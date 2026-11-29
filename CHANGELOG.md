@@ -17,6 +17,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-95ac875] — 2026-11-29
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (95ac875)`, Deno `2.9.8`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (33 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR): `dgcosenza/synchronet@sha256:4ca2cf6b3b9e11c80a8f2f165b3127d2005adf1af6f8271adb4d05088947bd3b` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-95ac875] — 2026-11-28
 
 ### Automated Daily Build
