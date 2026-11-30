@@ -23,7 +23,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/synchronet-docker?logo=github)](https://github.com/dgcosenza/synchronet-docker/commits/main)
 [![Docker Pulls](https://img.shields.io/docker/pulls/dgcosenza/synchronet?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/synchronet)
 [![Docker Image Size](https://img.shields.io/docker/image-size/dgcosenza/synchronet/latest?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/synchronet)
-[![Registries: Docker Hub + GHCR](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/synchronet-docker/pkgs/container/synchronet)
+[![Registries: Docker Hub + GHCR + GitLab](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR%20%2B%20GitLab-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/synchronet-docker/pkgs/container/synchronet)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/synchronet-docker/blob/main/LICENSE)
 [![Upstream License](https://img.shields.io/badge/upstream-GPL--2.0--or--later-green?logo=opensourceinitiative&logoColor=white)](https://www.synchro.net/copyright.html)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/synchronet-docker?logo=github)](https://github.com/dgcosenza/synchronet-docker/issues)
@@ -33,6 +33,7 @@ A source-built, actively maintained container image for **Synchronet BBS** on **
 
 - **Docker Hub:** [`dgcosenza/synchronet`](https://hub.docker.com/r/dgcosenza/synchronet)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/synchronet`](https://github.com/dgcosenza/synchronet-docker/pkgs/container/synchronet) (identical signed multi-arch digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/synchronet`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
 - **Source Repository:** [`dgcosenza/synchronet-docker`](https://github.com/dgcosenza/synchronet-docker)
 - **Upstream Application:** [`SynchronetBBS/sbbs`](https://github.com/SynchronetBBS/sbbs) (mirror of [`gitlab.synchro.net/main/sbbs`](https://gitlab.synchro.net/main/sbbs))
 - **License:** Packaging MIT; Synchronet GPL/LGPL (see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/synchronet-docker/blob/main/THIRD-PARTY-NOTICES.md))
@@ -60,6 +61,7 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 | Last verified build (UTC) | `2026-11-30` |
 | Published multi-arch digest | `dgcosenza/synchronet@sha256:ca4e754bd30a457b405b5e1ef681a591b1a6fed6f5499cc9168953d20e06bd81` |
 | GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:ca4e754bd30a457b405b5e1ef681a591b1a6fed6f5499cc9168953d20e06bd81` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:ca4e754bd30a457b405b5e1ef681a591b1a6fed6f5499cc9168953d20e06bd81` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
 
