@@ -52,16 +52,23 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (95ac875)` |
+| Synchronet BBS | `3.22a (4b72c86)` |
 | Deno | `2.9.8` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 136.0 MB` |
-| Last verified build (UTC) | `2026-11-29` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:4ca2cf6b3b9e11c80a8f2f165b3127d2005adf1af6f8271adb4d05088947bd3b` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:4ca2cf6b3b9e11c80a8f2f165b3127d2005adf1af6f8271adb4d05088947bd3b` |
+| Last verified build (UTC) | `2026-11-30` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:ca4e754bd30a457b405b5e1ef681a591b1a6fed6f5499cc9168953d20e06bd81` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:ca4e754bd30a457b405b5e1ef681a591b1a6fed6f5499cc9168953d20e06bd81` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (33 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
+
+**Recent upstream changes:**
+- Synchronet master advanced from 95ac875 to 4b72c86.
+- 5ec213e: Mail Server: fix mimehdr_q_decode() over-read on encoded word ending in '='
+- 6c90930: v322_new.md: Mail Server MIME header decoder over-read fix (#1414)
+- 49ebc4b: smblib: retry a message index read that hit EOF under the header lock
+- 62d5ad9: v322_new.md: message index read during e-mail purge fix
 <!-- versions:end -->
 
 

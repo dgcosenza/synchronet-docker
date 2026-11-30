@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-4b72c86] — 2026-11-30
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (4b72c86)`, Deno `2.9.8`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 95ac875 to 4b72c86.
+  - 5ec213e: Mail Server: fix mimehdr_q_decode() over-read on encoded word ending in '='
+  - 6c90930: v322_new.md: Mail Server MIME header decoder over-read fix (#1414)
+  - 49ebc4b: smblib: retry a message index read that hit EOF under the header lock
+  - 62d5ad9: v322_new.md: message index read during e-mail purge fix
+- CVEs resolved since previous scan: `CVE-2026-86139`.
+- Published multi-arch digest (Docker Hub + GHCR): `dgcosenza/synchronet@sha256:ca4e754bd30a457b405b5e1ef681a591b1a6fed6f5499cc9168953d20e06bd81` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-95ac875] — 2026-11-29
 
 ### Automated Daily Build
