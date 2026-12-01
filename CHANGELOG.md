@@ -22,15 +22,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 ### Automated Daily Build
 - Verified components: Synchronet BBS `3.22a (cdaab0f)`, Deno `2.9.8`, Base OS `Debian 13.8 (debian:13.8-slim)`.
 - Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
-- Upstream changes:
-  - Synchronet master advanced from 4b72c86 to cdaab0f.
-  - 134743c: Terminal Server: skip text-search directories with no matching files
-  - 10b6bcb: Web Server: confine requests to the web root itself, not name-prefix siblings
-  - 3787d22: find_login_id(): range-check a user number before narrowing it to int
-  - b084011: User lookups: a missing user file is not an error; skip a partial index record
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
 - Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (32 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:63def46a34a70cda84027c0956f8c241bb89f7c54611e84b67934f08d9bf8c07` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:93dad77814ca585139a59fd5c4cd63098682ae6783a30a39b9f52cff2a367d7d` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ---
 
 ## [3.22a-4b72c86] — 2026-11-30

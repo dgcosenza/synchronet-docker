@@ -59,18 +59,11 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 136.1 MB` |
 | Last verified build (UTC) | `2026-12-01` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:63def46a34a70cda84027c0956f8c241bb89f7c54611e84b67934f08d9bf8c07` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:63def46a34a70cda84027c0956f8c241bb89f7c54611e84b67934f08d9bf8c07` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:63def46a34a70cda84027c0956f8c241bb89f7c54611e84b67934f08d9bf8c07` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:93dad77814ca585139a59fd5c4cd63098682ae6783a30a39b9f52cff2a367d7d` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:93dad77814ca585139a59fd5c4cd63098682ae6783a30a39b9f52cff2a367d7d` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:93dad77814ca585139a59fd5c4cd63098682ae6783a30a39b9f52cff2a367d7d` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
-
-**Recent upstream changes:**
-- Synchronet master advanced from 4b72c86 to cdaab0f.
-- 134743c: Terminal Server: skip text-search directories with no matching files
-- 10b6bcb: Web Server: confine requests to the web root itself, not name-prefix siblings
-- 3787d22: find_login_id(): range-check a user number before narrowing it to int
-- b084011: User lookups: a missing user file is not an error; skip a partial index record
 <!-- versions:end -->
 
 
