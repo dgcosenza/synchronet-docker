@@ -33,7 +33,7 @@ A source-built, actively maintained container image for **Synchronet BBS** on **
 
 - **Docker Hub:** [`dgcosenza/synchronet`](https://hub.docker.com/r/dgcosenza/synchronet)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/synchronet`](https://github.com/dgcosenza/synchronet-docker/pkgs/container/synchronet) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/synchronet`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/synchronet`](https://gitlab.com/dgcosenza/containers/container_registry/13089920) (identical signed digest)
 - **Source Repository:** [`dgcosenza/synchronet-docker`](https://github.com/dgcosenza/synchronet-docker)
 - **Upstream Application:** [`SynchronetBBS/sbbs`](https://github.com/SynchronetBBS/sbbs) (mirror of [`gitlab.synchro.net/main/sbbs`](https://gitlab.synchro.net/main/sbbs))
 - **License:** Packaging MIT; Synchronet GPL/LGPL (see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/synchronet-docker/blob/main/THIRD-PARTY-NOTICES.md))
@@ -76,6 +76,8 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 
 ## Supported Tags
 
+Identical signed OCI digests are published to **Docker Hub** (`dgcosenza/synchronet`), **GHCR** (`ghcr.io/dgcosenza/synchronet`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/synchronet`).
+
 | Tag | Policy | Description |
 | --- | --- | --- |
 | `<version>-<commit>-<YYYYMMDD>` (e.g. `3.22a-c20f737-20261124`) | **Immutable** | Point-in-time build pinning the Synchronet version, upstream commit, and UTC build date. |
@@ -102,7 +104,7 @@ image: dgcosenza/synchronet:latest@sha256:<digest>
 | `linux/amd64` | **Published & natively tested** | Built, smoke-tested, Dive-gated, Syft/Trivy/Grype-scanned, and Cosign-signed on native x86_64 CI runners. |
 | `linux/arm64` | **Not supported (upstream limitation)** | Synchronet's embedded SpiderMonkey 1.8.5 runtime registers an `aarch64` Linux constructor (`src/sbbs3/js_global.cpp`, `addr_compat_layout_hack`) that calls `personality(ADDR_COMPAT_LAYOUT)` and aborts with `Operation not permitted` under default container seccomp profiles (upstream `bbsio/synchronet` is likewise `amd64`-only). |
 
-Identical signed OCI digests are published to **Docker Hub** and **GHCR** (`ghcr.io/dgcosenza/synchronet`), accompanied by automated signed [GitHub Releases](https://github.com/dgcosenza/synchronet-docker/releases).
+Identical signed OCI digests are published to **Docker Hub**, **GHCR** (`ghcr.io/dgcosenza/synchronet`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/synchronet`), accompanied by automated signed [GitHub Releases](https://github.com/dgcosenza/synchronet-docker/releases).
 
 ## Quick Start
 
@@ -234,7 +236,7 @@ This image preserves the `/sbbs-data` layout for the Synchronet `3.22a` data lin
 
 ## Supply-Chain Verification
 
-Every published digest (multi-arch index and per-architecture manifests) on both Docker Hub and GHCR is keyless-signed with **Sigstore Cosign** (GitHub OIDC), attested with **SPDX** and **CycloneDX** SBOMs, and backed by **SLSA Build L3** provenance (`actions/attest-build-provenance`).
+Every published digest (multi-arch index and per-architecture manifests) across Docker Hub, GHCR, and GitLab Container Registry is keyless-signed with **Sigstore Cosign** (GitHub OIDC), attested with **SPDX** and **CycloneDX** SBOMs, and backed by **SLSA Build L3** provenance (`actions/attest-build-provenance`).
 
 ### Verify image signature with Cosign
 
@@ -245,6 +247,8 @@ cosign verify \
   ghcr.io/dgcosenza/synchronet:latest
 
 # Identical digest on Docker Hub: replace ghcr.io/dgcosenza/synchronet:latest with dgcosenza/synchronet:latest
+
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/synchronet:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/synchronet:latest)
 ```
 
 ### Verify SPDX / CycloneDX SBOM attestations and SLSA Build Provenance
@@ -303,7 +307,7 @@ docker buildx build \
 
 1. **Resolve:** Checks latest Synchronet `master` commit (`SynchronetBBS/sbbs`), validates `sbbsdefs.h`, resolves latest SHA-256-verified Deno and Debian 13 slim base digest.
 2. **Rebuild & gate:** Daily `--no-cache` build on `linux/amd64`, SPDX/CycloneDX SBOMs, Dive >=95%, Trivy + Grype (0 fixable CVEs of any severity), SARIF upload, and [`tests/smoke.sh`](https://github.com/dgcosenza/synchronet-docker/blob/main/tests/smoke.sh).
-3. **Publish & attest:** Mirrors identical Cosign-signed SLSA L3 digests to GHCR, Docker Hub, and configured secondary registries, plus a signed GitHub Release.
+3. **Publish & attest:** Mirrors identical Cosign-signed SLSA L3 digests to GHCR, Docker Hub, and GitLab Container Registry, plus a signed GitHub Release.
 4. **Docs sync & alerting:** Auto-commits `versions.json`/`README.md`/`CHANGELOG.md`, syncs Docker Hub overview, and manages a single `ci-failure` issue.
 
 
