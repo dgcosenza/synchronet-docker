@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (4b72c86)` |
+| Synchronet BBS | `3.22a (cdaab0f)` |
 | Deno | `2.9.8` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 136.0 MB` |
-| Last verified build (UTC) | `2026-11-30` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:ca4e754bd30a457b405b5e1ef681a591b1a6fed6f5499cc9168953d20e06bd81` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:ca4e754bd30a457b405b5e1ef681a591b1a6fed6f5499cc9168953d20e06bd81` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:ca4e754bd30a457b405b5e1ef681a591b1a6fed6f5499cc9168953d20e06bd81` |
+| Uncompressed size (per arch) | `amd64: 136.1 MB` |
+| Last verified build (UTC) | `2026-12-01` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:63def46a34a70cda84027c0956f8c241bb89f7c54611e84b67934f08d9bf8c07` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:63def46a34a70cda84027c0956f8c241bb89f7c54611e84b67934f08d9bf8c07` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:63def46a34a70cda84027c0956f8c241bb89f7c54611e84b67934f08d9bf8c07` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 95ac875 to 4b72c86.
-- 5ec213e: Mail Server: fix mimehdr_q_decode() over-read on encoded word ending in '='
-- 6c90930: v322_new.md: Mail Server MIME header decoder over-read fix (#1414)
-- 49ebc4b: smblib: retry a message index read that hit EOF under the header lock
-- 62d5ad9: v322_new.md: message index read during e-mail purge fix
+- Synchronet master advanced from 4b72c86 to cdaab0f.
+- 134743c: Terminal Server: skip text-search directories with no matching files
+- 10b6bcb: Web Server: confine requests to the web root itself, not name-prefix siblings
+- 3787d22: find_login_id(): range-check a user number before narrowing it to int
+- b084011: User lookups: a missing user file is not an error; skip a partial index record
 <!-- versions:end -->
 
 
