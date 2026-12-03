@@ -53,17 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (cdaab0f)` |
+| Synchronet BBS | `3.22a (77a0284)` |
 | Deno | `2.9.8` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 136.1 MB` |
-| Last verified build (UTC) | `2026-12-01` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:93dad77814ca585139a59fd5c4cd63098682ae6783a30a39b9f52cff2a367d7d` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:93dad77814ca585139a59fd5c4cd63098682ae6783a30a39b9f52cff2a367d7d` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:93dad77814ca585139a59fd5c4cd63098682ae6783a30a39b9f52cff2a367d7d` |
+| Last verified build (UTC) | `2026-12-03` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:b18f5b7e746e8ef2181e58ccf9bae9ee5f3bab822b3831d368bfa369287d8110` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:b18f5b7e746e8ef2181e58ccf9bae9ee5f3bab822b3831d368bfa369287d8110` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:b18f5b7e746e8ef2181e58ccf9bae9ee5f3bab822b3831d368bfa369287d8110` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
+
+**Recent upstream changes:**
+- Synchronet master advanced from cdaab0f to 77a0284.
+- 560d29b: Web: add stock 413 and 503 error pages
+- 51079f0: install-sbbs.mk: detect GTK 3, not libglade 2, for the GTK sysop tools
+- 750f43b: install-sbbs.mk: apply setcap last, after the install step
+- 3a6d09b: websocketservice.js: send a well-formed PROXY header, from a trusted source
 <!-- versions:end -->
 
 

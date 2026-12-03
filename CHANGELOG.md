@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-77a0284] — 2026-12-03
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (77a0284)`, Deno `2.9.8`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from cdaab0f to 77a0284.
+  - 560d29b: Web: add stock 413 and 503 error pages
+  - 51079f0: install-sbbs.mk: detect GTK 3, not libglade 2, for the GTK sysop tools
+  - 750f43b: install-sbbs.mk: apply setcap last, after the install step
+  - 3a6d09b: websocketservice.js: send a well-formed PROXY header, from a trusted source
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (32 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:b18f5b7e746e8ef2181e58ccf9bae9ee5f3bab822b3831d368bfa369287d8110` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-cdaab0f] — 2026-12-01
 
 ### Automated Daily Build
