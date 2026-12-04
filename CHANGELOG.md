@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-f90dc58] — 2026-12-04
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (f90dc58)`, Deno `2.9.8`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 77a0284 to f90dc58.
+  - dad9bb4: text.dat: highlight the N of [Next] in the file info prompts
+  - b7f3bfe: Terminal Server: mnemonic prompts are lightbars
+  - 3cd3da9: listfiles.js, msglist.js: lightbar prompts
+  - 9bcf7c1: Revert "text.dat: highlight the N of [Next] in the file info prompts"
+- CVEs resolved since previous scan: `CVE-2026-107494`, `CVE-2026-124709`.
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:dc20d2171ae19921ff680ac1b4ad47ae09e4bfea56495a9a3e91d9d27955ac3d` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-77a0284] — 2026-12-03
 
 ### Automated Daily Build

@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (77a0284)` |
+| Synchronet BBS | `3.22a (f90dc58)` |
 | Deno | `2.9.8` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 136.1 MB` |
-| Last verified build (UTC) | `2026-12-03` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:b18f5b7e746e8ef2181e58ccf9bae9ee5f3bab822b3831d368bfa369287d8110` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:b18f5b7e746e8ef2181e58ccf9bae9ee5f3bab822b3831d368bfa369287d8110` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:b18f5b7e746e8ef2181e58ccf9bae9ee5f3bab822b3831d368bfa369287d8110` |
+| Uncompressed size (per arch) | `amd64: 135.6 MB` |
+| Last verified build (UTC) | `2026-12-04` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:dc20d2171ae19921ff680ac1b4ad47ae09e4bfea56495a9a3e91d9d27955ac3d` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:dc20d2171ae19921ff680ac1b4ad47ae09e4bfea56495a9a3e91d9d27955ac3d` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:dc20d2171ae19921ff680ac1b4ad47ae09e4bfea56495a9a3e91d9d27955ac3d` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from cdaab0f to 77a0284.
-- 560d29b: Web: add stock 413 and 503 error pages
-- 51079f0: install-sbbs.mk: detect GTK 3, not libglade 2, for the GTK sysop tools
-- 750f43b: install-sbbs.mk: apply setcap last, after the install step
-- 3a6d09b: websocketservice.js: send a well-formed PROXY header, from a trusted source
+- Synchronet master advanced from 77a0284 to f90dc58.
+- dad9bb4: text.dat: highlight the N of [Next] in the file info prompts
+- b7f3bfe: Terminal Server: mnemonic prompts are lightbars
+- 3cd3da9: listfiles.js, msglist.js: lightbar prompts
+- 9bcf7c1: Revert "text.dat: highlight the N of [Next] in the file info prompts"
 <!-- versions:end -->
 
 
