@@ -82,7 +82,7 @@ RUN set -eux; \
 COPY --chmod=0755 scripts /sbbs/scripts
 RUN /sbbs/scripts/post-build.sh
 
-FROM runtime-base AS runtime
+FROM runtime-base AS runtime-root
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 ARG BUILD_DATE=unknown
 ARG SYNCHRONET_COMMIT=c20f7377662025b629978cfeade8563a6a7ac97e
@@ -106,6 +106,21 @@ RUN set -eux; \
     done; \
     rm -f /tmp/ldd-*.txt; \
     install -d -o sbbs -g sbbs /sbbs-data
+
+# ---- Final stage: flattened rootfs (zero base-upgrade waste in Dive) ----
+FROM scratch AS runtime
+
+ARG BUILD_DATE=unknown
+ARG SYNCHRONET_COMMIT=c20f7377662025b629978cfeade8563a6a7ac97e
+ARG SYNCHRONET_VERSION=3.22a
+ARG DENO_VERSION=2.9.8
+ARG IMAGE_REVISION=""
+ARG IMAGE_SOURCE="https://github.com/dgcosenza/synchronet-docker"
+
+# hadolint ignore=DL3067
+COPY --from=runtime-root / /
+
+ENV PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
 WORKDIR /sbbs
 USER sbbs:sbbs
