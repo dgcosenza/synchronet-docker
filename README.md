@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (f90dc58)` |
+| Synchronet BBS | `3.22a (c23b186)` |
 | Deno | `2.9.8` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 135.6 MB` |
-| Last verified build (UTC) | `2026-12-04` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:dc20d2171ae19921ff680ac1b4ad47ae09e4bfea56495a9a3e91d9d27955ac3d` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:dc20d2171ae19921ff680ac1b4ad47ae09e4bfea56495a9a3e91d9d27955ac3d` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:dc20d2171ae19921ff680ac1b4ad47ae09e4bfea56495a9a3e91d9d27955ac3d` |
+| Last verified build (UTC) | `2026-12-05` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:dffbb9363850b35e695d5032a8997f29d3f35783ef896e8e7d9b9c72c3584c3c` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:dffbb9363850b35e695d5032a8997f29d3f35783ef896e8e7d9b9c72c3584c3c` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:dffbb9363850b35e695d5032a8997f29d3f35783ef896e8e7d9b9c72c3584c3c` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 77a0284 to f90dc58.
-- dad9bb4: text.dat: highlight the N of [Next] in the file info prompts
-- b7f3bfe: Terminal Server: mnemonic prompts are lightbars
-- 3cd3da9: listfiles.js, msglist.js: lightbar prompts
-- 9bcf7c1: Revert "text.dat: highlight the N of [Next] in the file info prompts"
+- Synchronet master advanced from f90dc58 to c23b186.
+- 3e0efc5: Terminal: dumb-terminal cleartoeol() left the cursor one column left
+- c206055: yesnobar.js: prompt and lightbar colors are modopts.ini options
+- 1afc793: File.iniGetObject/iniGetAllObjects: add strings option; fast cfglib reads
+- ea56e8a: Mail replies follow a local message's Reply-To user (#1470)
 <!-- versions:end -->
 
 
