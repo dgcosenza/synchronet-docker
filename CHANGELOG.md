@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-2abced1] — 2026-12-06
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (2abced1)`, Deno `2.9.8`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from c23b186 to 2abced1.
+  - dde5750: Daily event: log dated-log maintenance sizes in human-readable form
+  - 359edcd: Scan prompts: default to All; the Quit key aborts
+  - 0f44008: Timestamped rotation of undated logs; dated log patterns relative to logs dir
+  - ecdf9bc: main.ini: stock log rotation defaults use timestamped rotation
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:f4720ddf8d244d860f730b00c9ea932e071797da70bfe387e02dcdf6b6a7de94` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-c23b186] — 2026-12-05
 
 ### Automated Daily Build

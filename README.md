@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (c23b186)` |
+| Synchronet BBS | `3.22a (2abced1)` |
 | Deno | `2.9.8` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 135.6 MB` |
-| Last verified build (UTC) | `2026-12-05` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:dffbb9363850b35e695d5032a8997f29d3f35783ef896e8e7d9b9c72c3584c3c` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:dffbb9363850b35e695d5032a8997f29d3f35783ef896e8e7d9b9c72c3584c3c` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:dffbb9363850b35e695d5032a8997f29d3f35783ef896e8e7d9b9c72c3584c3c` |
+| Uncompressed size (per arch) | `amd64: 135.7 MB` |
+| Last verified build (UTC) | `2026-12-06` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:f4720ddf8d244d860f730b00c9ea932e071797da70bfe387e02dcdf6b6a7de94` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:f4720ddf8d244d860f730b00c9ea932e071797da70bfe387e02dcdf6b6a7de94` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:f4720ddf8d244d860f730b00c9ea932e071797da70bfe387e02dcdf6b6a7de94` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from f90dc58 to c23b186.
-- 3e0efc5: Terminal: dumb-terminal cleartoeol() left the cursor one column left
-- c206055: yesnobar.js: prompt and lightbar colors are modopts.ini options
-- 1afc793: File.iniGetObject/iniGetAllObjects: add strings option; fast cfglib reads
-- ea56e8a: Mail replies follow a local message's Reply-To user (#1470)
+- Synchronet master advanced from c23b186 to 2abced1.
+- dde5750: Daily event: log dated-log maintenance sizes in human-readable form
+- 359edcd: Scan prompts: default to All; the Quit key aborts
+- 0f44008: Timestamped rotation of undated logs; dated log patterns relative to logs dir
+- ecdf9bc: main.ini: stock log rotation defaults use timestamped rotation
 <!-- versions:end -->
 
 
