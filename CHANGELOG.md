@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-987f0ea] — 2026-12-07
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (987f0ea)`, Deno `2.9.8`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 2abced1 to 987f0ea.
+  - 6025422: SCFG: MX Relay Hosts setting; keep MXRelayHosts as a string list
+  - f81a406: text.dat: Y/n and y/N prompt answer keys are mouse hot-spots
+  - 03a480a: Message editor: re-wrap the paragraph after typing past the margin
+  - e3bd1b1: Message editor: /L keeps the cursor's line and fits wide lines
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:36084dcbddf7bc6ce72354ed30940dd72f11cf35651861b8c63c70178d4eda1f` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-2abced1] — 2026-12-06
 
 ### Automated Daily Build

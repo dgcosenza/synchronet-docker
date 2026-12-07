@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (2abced1)` |
+| Synchronet BBS | `3.22a (987f0ea)` |
 | Deno | `2.9.8` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 135.7 MB` |
-| Last verified build (UTC) | `2026-12-06` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:f4720ddf8d244d860f730b00c9ea932e071797da70bfe387e02dcdf6b6a7de94` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:f4720ddf8d244d860f730b00c9ea932e071797da70bfe387e02dcdf6b6a7de94` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:f4720ddf8d244d860f730b00c9ea932e071797da70bfe387e02dcdf6b6a7de94` |
+| Last verified build (UTC) | `2026-12-07` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:36084dcbddf7bc6ce72354ed30940dd72f11cf35651861b8c63c70178d4eda1f` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:36084dcbddf7bc6ce72354ed30940dd72f11cf35651861b8c63c70178d4eda1f` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:36084dcbddf7bc6ce72354ed30940dd72f11cf35651861b8c63c70178d4eda1f` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from c23b186 to 2abced1.
-- dde5750: Daily event: log dated-log maintenance sizes in human-readable form
-- 359edcd: Scan prompts: default to All; the Quit key aborts
-- 0f44008: Timestamped rotation of undated logs; dated log patterns relative to logs dir
-- ecdf9bc: main.ini: stock log rotation defaults use timestamped rotation
+- Synchronet master advanced from 2abced1 to 987f0ea.
+- 6025422: SCFG: MX Relay Hosts setting; keep MXRelayHosts as a string list
+- f81a406: text.dat: Y/n and y/N prompt answer keys are mouse hot-spots
+- 03a480a: Message editor: re-wrap the paragraph after typing past the margin
+- e3bd1b1: Message editor: /L keeps the cursor's line and fits wide lines
 <!-- versions:end -->
 
 
