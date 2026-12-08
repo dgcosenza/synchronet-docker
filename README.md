@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (987f0ea)` |
+| Synchronet BBS | `3.22a (1afc092)` |
 | Deno | `2.9.8` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 135.7 MB` |
-| Last verified build (UTC) | `2026-12-07` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:36084dcbddf7bc6ce72354ed30940dd72f11cf35651861b8c63c70178d4eda1f` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:36084dcbddf7bc6ce72354ed30940dd72f11cf35651861b8c63c70178d4eda1f` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:36084dcbddf7bc6ce72354ed30940dd72f11cf35651861b8c63c70178d4eda1f` |
+| Last verified build (UTC) | `2026-12-08` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:14390efcebda0bf3097e481dc5600fcdfc85fe9248ed3564b1c0a12083334901` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:14390efcebda0bf3097e481dc5600fcdfc85fe9248ed3564b1c0a12083334901` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:14390efcebda0bf3097e481dc5600fcdfc85fe9248ed3564b1c0a12083334901` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 2abced1 to 987f0ea.
-- 6025422: SCFG: MX Relay Hosts setting; keep MXRelayHosts as a string list
-- f81a406: text.dat: Y/n and y/N prompt answer keys are mouse hot-spots
-- 03a480a: Message editor: re-wrap the paragraph after typing past the margin
-- e3bd1b1: Message editor: /L keeps the cursor's line and fits wide lines
+- Synchronet master advanced from 987f0ea to 1afc092.
+- 80b35d9: Add file_islink() and file_realpath() JS globals
+- 066260f: file_islink test: fix the directory-link target
+- 92abd03: logon.js: let Guests skip the name/e-mail/location/referral prompts
+- 332fa97: Guest logons use terminal type auto-detection, like new users
 <!-- versions:end -->
 
 

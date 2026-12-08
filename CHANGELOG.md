@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-1afc092] — 2026-12-08
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (1afc092)`, Deno `2.9.8`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 987f0ea to 1afc092.
+  - 80b35d9: Add file_islink() and file_realpath() JS globals
+  - 066260f: file_islink test: fix the directory-link target
+  - 92abd03: logon.js: let Guests skip the name/e-mail/location/referral prompts
+  - 332fa97: Guest logons use terminal type auto-detection, like new users
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:14390efcebda0bf3097e481dc5600fcdfc85fe9248ed3564b1c0a12083334901` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-987f0ea] — 2026-12-07
 
 ### Automated Daily Build
