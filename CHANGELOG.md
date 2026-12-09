@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-7b183f8] — 2026-12-09
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (7b183f8)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 1afc092 to 7b183f8.
+  - 2c4066e: bbs_session.py: answer [Hit a key] and a wrapped yes/no bar
+  - eb9528c: listfiles: show the system's Quit key in the default key tips
+  - d54503f: testing skill: terminal size limits, logon pause, listen address
+  - 7456d55: Terminal Server: let running events finish on a recycle or shutdown
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:70f8e1c3ee296a6155fa55fcbcfa4924a81f70710ca18803fae10b150e21dda9` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-1afc092] — 2026-12-08
 
 ### Automated Daily Build

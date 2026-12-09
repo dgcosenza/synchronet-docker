@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (1afc092)` |
-| Deno | `2.9.8` |
+| Synchronet BBS | `3.22a (7b183f8)` |
+| Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 135.7 MB` |
-| Last verified build (UTC) | `2026-12-08` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:14390efcebda0bf3097e481dc5600fcdfc85fe9248ed3564b1c0a12083334901` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:14390efcebda0bf3097e481dc5600fcdfc85fe9248ed3564b1c0a12083334901` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:14390efcebda0bf3097e481dc5600fcdfc85fe9248ed3564b1c0a12083334901` |
+| Uncompressed size (per arch) | `amd64: 136.9 MB` |
+| Last verified build (UTC) | `2026-12-09` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:70f8e1c3ee296a6155fa55fcbcfa4924a81f70710ca18803fae10b150e21dda9` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:70f8e1c3ee296a6155fa55fcbcfa4924a81f70710ca18803fae10b150e21dda9` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:70f8e1c3ee296a6155fa55fcbcfa4924a81f70710ca18803fae10b150e21dda9` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 987f0ea to 1afc092.
-- 80b35d9: Add file_islink() and file_realpath() JS globals
-- 066260f: file_islink test: fix the directory-link target
-- 92abd03: logon.js: let Guests skip the name/e-mail/location/referral prompts
-- 332fa97: Guest logons use terminal type auto-detection, like new users
+- Synchronet master advanced from 1afc092 to 7b183f8.
+- 2c4066e: bbs_session.py: answer [Hit a key] and a wrapped yes/no bar
+- eb9528c: listfiles: show the system's Quit key in the default key tips
+- d54503f: testing skill: terminal size limits, logon pause, listen address
+- 7456d55: Terminal Server: let running events finish on a recycle or shutdown
 <!-- versions:end -->
 
 
