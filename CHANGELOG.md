@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-ebe17dc] — 2026-12-10
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (ebe17dc)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 7b183f8 to ebe17dc.
+  - a0883e6: build: link the server libraries after libsbbs
+  - 01ad4b2: Fix clang warnings on macOS outside of sprintf()
+  - 6b256b4: Replace the remaining sprintf() calls in sbbs3 with snprintf()
+  - e9a3e6e: html_encode(): fix heap and stack overflows on ANSI input
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:98f11bfa61a6c5af22eb9df4f2e7696a2a956d43ac8fd602adccbf422a8e2658` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-7b183f8] — 2026-12-09
 
 ### Automated Daily Build
