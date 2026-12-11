@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-88538d7] — 2026-12-11
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (88538d7)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from ebe17dc to 88538d7.
+  - 49d2624: termgfx: play music through SyncTERM’s native MIDI backend
+  - 6b2e79b: Merge branch 'termgfx-native-midi' into 'master'
+  - ff8e5b0: Add spell checker to FSEditor
+  - c79d046: Merge branch 'fseditor-spellcheck' into 'master'
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:b0d2a4fa2aba98ba192952364dfe20acb5adc342486435db91618d3d2535bfda` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-ebe17dc] — 2026-12-10
 
 ### Automated Daily Build

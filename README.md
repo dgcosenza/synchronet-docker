@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (ebe17dc)` |
+| Synchronet BBS | `3.22a (88538d7)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 137.1 MB` |
-| Last verified build (UTC) | `2026-12-10` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:98f11bfa61a6c5af22eb9df4f2e7696a2a956d43ac8fd602adccbf422a8e2658` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:98f11bfa61a6c5af22eb9df4f2e7696a2a956d43ac8fd602adccbf422a8e2658` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:98f11bfa61a6c5af22eb9df4f2e7696a2a956d43ac8fd602adccbf422a8e2658` |
+| Last verified build (UTC) | `2026-12-11` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:b0d2a4fa2aba98ba192952364dfe20acb5adc342486435db91618d3d2535bfda` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:b0d2a4fa2aba98ba192952364dfe20acb5adc342486435db91618d3d2535bfda` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:b0d2a4fa2aba98ba192952364dfe20acb5adc342486435db91618d3d2535bfda` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 7b183f8 to ebe17dc.
-- a0883e6: build: link the server libraries after libsbbs
-- 01ad4b2: Fix clang warnings on macOS outside of sprintf()
-- 6b256b4: Replace the remaining sprintf() calls in sbbs3 with snprintf()
-- e9a3e6e: html_encode(): fix heap and stack overflows on ANSI input
+- Synchronet master advanced from ebe17dc to 88538d7.
+- 49d2624: termgfx: play music through SyncTERM’s native MIDI backend
+- 6b2e79b: Merge branch 'termgfx-native-midi' into 'master'
+- ff8e5b0: Add spell checker to FSEditor
+- c79d046: Merge branch 'fseditor-spellcheck' into 'master'
 <!-- versions:end -->
 
 
