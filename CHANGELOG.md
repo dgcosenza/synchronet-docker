@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-75cc6cd] — 2026-12-12
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (75cc6cd)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 88538d7 to 75cc6cd.
+  - ca36916: Logon: hide the avatar on terminals under 80 columns (#1474)
+  - f42cb4c: Version display splits at narrow widths (#1474)
+  - 33a8622: Word-wrap the message pointers reset notice (#1474)
+  - 7963b16: Lightbar items hidden by @SYSONLY@ are skipped quietly
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:a97e8cc7e35b3d6b3731fbce0be397b405c079f2ee5e9c1f37ce14b753257299` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-88538d7] — 2026-12-11
 
 ### Automated Daily Build

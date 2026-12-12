@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (88538d7)` |
+| Synchronet BBS | `3.22a (75cc6cd)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 137.1 MB` |
-| Last verified build (UTC) | `2026-12-11` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:b0d2a4fa2aba98ba192952364dfe20acb5adc342486435db91618d3d2535bfda` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:b0d2a4fa2aba98ba192952364dfe20acb5adc342486435db91618d3d2535bfda` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:b0d2a4fa2aba98ba192952364dfe20acb5adc342486435db91618d3d2535bfda` |
+| Last verified build (UTC) | `2026-12-12` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:a97e8cc7e35b3d6b3731fbce0be397b405c079f2ee5e9c1f37ce14b753257299` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:a97e8cc7e35b3d6b3731fbce0be397b405c079f2ee5e9c1f37ce14b753257299` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:a97e8cc7e35b3d6b3731fbce0be397b405c079f2ee5e9c1f37ce14b753257299` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from ebe17dc to 88538d7.
-- 49d2624: termgfx: play music through SyncTERM’s native MIDI backend
-- 6b2e79b: Merge branch 'termgfx-native-midi' into 'master'
-- ff8e5b0: Add spell checker to FSEditor
-- c79d046: Merge branch 'fseditor-spellcheck' into 'master'
+- Synchronet master advanced from 88538d7 to 75cc6cd.
+- ca36916: Logon: hide the avatar on terminals under 80 columns (#1474)
+- f42cb4c: Version display splits at narrow widths (#1474)
+- 33a8622: Word-wrap the message pointers reset notice (#1474)
+- 7963b16: Lightbar items hidden by @SYSONLY@ are skipped quietly
 <!-- versions:end -->
 
 
