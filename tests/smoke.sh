@@ -29,7 +29,7 @@ test "$UID_ACTUAL" = "1000"
 test "$GID_ACTUAL" = "1000"
 
 # Verify cap_net_bind_service capability is set on the sbbs binary.
-docker exec "$NAME" getcap /sbbs/exec/sbbs | grep -q 'cap_net_bind_service'
+docker exec "$NAME" getcap /sbbs/exec/sbbs | grep 'cap_net_bind_service' >/dev/null
 
 # A freshly initialized Synchronet database has no users, so webv4's
 # index.xjs (and the image HEALTHCHECK that curls it) reports
@@ -66,7 +66,7 @@ if [ -z "${USER_COUNT}" ] || [ "${USER_COUNT}" -eq 0 ]; then
   for _ in 1 2 3; do
     OUT="$(docker exec "$NAME" /sbbs/exec/jsexec -n /sbbs/exec/makeuser.js Bootstrap -P "$BOOTSTRAP_PASS" 2>&1 || true)"
     printf '%s\n' "$OUT"
-    if printf '%s\n' "$OUT" | grep -q 'created successfully'; then
+    if grep -q 'created successfully' <<< "$OUT"; then
       BOOTSTRAPPED=1
       break
     fi
@@ -110,7 +110,7 @@ echo "Docker healthcheck: healthy"
 # and verify webv4 serves it with HTTP 200.
 READY=0
 for _ in $(seq 1 60); do
-  if ! docker ps -q --filter "name=^/${NAME}$" | grep -q .; then
+  if [ -z "$(docker ps -q --filter "name=^/${NAME}$")" ]; then
     echo "ERROR: container exited prematurely:" >&2
     docker logs "$NAME" >&2 || true
     exit 1
@@ -137,7 +137,7 @@ BODY="$(docker exec "$NAME" curl --fail --silent --show-error --max-time 10 http
 test "$BODY" = "synchronet-smoke-ok"
 
 # Verify sbbs daemon process runs under the non-root sbbs account.
-docker exec "$NAME" ps -eo user,comm | grep -qE '^sbbs[[:space:]]+sbbs$'
+docker exec "$NAME" ps -eo user,comm | grep -E '^sbbs[[:space:]]+sbbs$' >/dev/null
 
 # Verify /sbbs-data was initialized.
 test -f "${TMPDATA}/ctrl/sbbs.ini"
