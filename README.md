@@ -59,18 +59,11 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 138.0 MB` |
 | Last verified build (UTC) | `2026-12-13` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:fa473a87802be4ceff2330b0f7ba91cd9d17f967be67a6f2becdfce99db41b64` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:fa473a87802be4ceff2330b0f7ba91cd9d17f967be67a6f2becdfce99db41b64` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:fa473a87802be4ceff2330b0f7ba91cd9d17f967be67a6f2becdfce99db41b64` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:88dd91b7bdbad5c5869ce6227f9dad68c31e4ac02c12ef76184bc54a28f7fc7f` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:88dd91b7bdbad5c5869ce6227f9dad68c31e4ac02c12ef76184bc54a28f7fc7f` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:88dd91b7bdbad5c5869ce6227f9dad68c31e4ac02c12ef76184bc54a28f7fc7f` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
-
-**Recent upstream changes:**
-- Synchronet master advanced from 75cc6cd to f6a40f9.
-- 5a9abb6: IMAP: match SEARCH CHARSET without regard to case
-- 1db3c2a: JS console sound methods accept a path
-- 536a24e: UTOPIA: play the background music from the door's own directory
-- 759ede0: UTOPIA: fish face east or west
 <!-- versions:end -->
 
 
