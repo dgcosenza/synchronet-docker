@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-f6a40f9] — 2026-12-13
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (f6a40f9)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 75cc6cd to f6a40f9.
+  - 5a9abb6: IMAP: match SEARCH CHARSET without regard to case
+  - 1db3c2a: JS console sound methods accept a path
+  - 536a24e: UTOPIA: play the background music from the door's own directory
+  - 759ede0: UTOPIA: fish face east or west
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:fa473a87802be4ceff2330b0f7ba91cd9d17f967be67a6f2becdfce99db41b64` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-75cc6cd] — 2026-12-12
 
 ### Automated Daily Build

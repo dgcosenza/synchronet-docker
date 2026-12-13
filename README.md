@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (75cc6cd)` |
+| Synchronet BBS | `3.22a (f6a40f9)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 137.1 MB` |
-| Last verified build (UTC) | `2026-12-12` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:a97e8cc7e35b3d6b3731fbce0be397b405c079f2ee5e9c1f37ce14b753257299` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:a97e8cc7e35b3d6b3731fbce0be397b405c079f2ee5e9c1f37ce14b753257299` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:a97e8cc7e35b3d6b3731fbce0be397b405c079f2ee5e9c1f37ce14b753257299` |
+| Uncompressed size (per arch) | `amd64: 138.0 MB` |
+| Last verified build (UTC) | `2026-12-13` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:fa473a87802be4ceff2330b0f7ba91cd9d17f967be67a6f2becdfce99db41b64` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:fa473a87802be4ceff2330b0f7ba91cd9d17f967be67a6f2becdfce99db41b64` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:fa473a87802be4ceff2330b0f7ba91cd9d17f967be67a6f2becdfce99db41b64` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 88538d7 to 75cc6cd.
-- ca36916: Logon: hide the avatar on terminals under 80 columns (#1474)
-- f42cb4c: Version display splits at narrow widths (#1474)
-- 33a8622: Word-wrap the message pointers reset notice (#1474)
-- 7963b16: Lightbar items hidden by @SYSONLY@ are skipped quietly
+- Synchronet master advanced from 75cc6cd to f6a40f9.
+- 5a9abb6: IMAP: match SEARCH CHARSET without regard to case
+- 1db3c2a: JS console sound methods accept a path
+- 536a24e: UTOPIA: play the background music from the door's own directory
+- 759ede0: UTOPIA: fish face east or west
 <!-- versions:end -->
 
 
