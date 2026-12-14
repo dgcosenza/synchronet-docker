@@ -53,17 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (f6a40f9)` |
+| Synchronet BBS | `3.22a (abd7ee7)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 138.0 MB` |
-| Last verified build (UTC) | `2026-12-13` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:88dd91b7bdbad5c5869ce6227f9dad68c31e4ac02c12ef76184bc54a28f7fc7f` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:88dd91b7bdbad5c5869ce6227f9dad68c31e4ac02c12ef76184bc54a28f7fc7f` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:88dd91b7bdbad5c5869ce6227f9dad68c31e4ac02c12ef76184bc54a28f7fc7f` |
+| Uncompressed size (per arch) | `amd64: 140.8 MB` |
+| Last verified build (UTC) | `2026-12-14` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:183413645c7777c9b87be7ebe46ce8ed6fdc20f0205b4dfa26efd33bd93a1337` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:183413645c7777c9b87be7ebe46ce8ed6fdc20f0205b4dfa26efd33bd93a1337` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:183413645c7777c9b87be7ebe46ce8ed6fdc20f0205b4dfa26efd33bd93a1337` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
+
+**Recent upstream changes:**
+- Synchronet master advanced from f6a40f9 to abd7ee7.
+- d68968a: jsdocs: regenerate for console.midi asked on first use
+- b444566: Add @IF:ars@ and @ELSEIF:ars@ conditional display @-codes (#1491)
+- feb9ca8: xpbeep: wait for returned CoreAudio buffers in synchronous playback
+- 881e7ae: Bring the xptls library updates from replace-cryptlib to master
 <!-- versions:end -->
 
 

@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-abd7ee7] — 2026-12-14
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (abd7ee7)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from f6a40f9 to abd7ee7.
+  - d68968a: jsdocs: regenerate for console.midi asked on first use
+  - b444566: Add @IF:ars@ and @ELSEIF:ars@ conditional display @-codes (#1491)
+  - feb9ca8: xpbeep: wait for returned CoreAudio buffers in synchronous playback
+  - 881e7ae: Bring the xptls library updates from replace-cryptlib to master
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:183413645c7777c9b87be7ebe46ce8ed6fdc20f0205b4dfa26efd33bd93a1337` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-f6a40f9] — 2026-12-13
 
 ### Automated Daily Build
