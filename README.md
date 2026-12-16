@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (abd7ee7)` |
+| Synchronet BBS | `3.22a (ec89870)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 140.8 MB` |
-| Last verified build (UTC) | `2026-12-14` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:183413645c7777c9b87be7ebe46ce8ed6fdc20f0205b4dfa26efd33bd93a1337` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:183413645c7777c9b87be7ebe46ce8ed6fdc20f0205b4dfa26efd33bd93a1337` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:183413645c7777c9b87be7ebe46ce8ed6fdc20f0205b4dfa26efd33bd93a1337` |
+| Uncompressed size (per arch) | `amd64: 140.9 MB` |
+| Last verified build (UTC) | `2026-12-16` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:41f6df00833fc2839cdfb70e04ee0e40bcccff0d44d2b334a04aa97b50957f04` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:41f6df00833fc2839cdfb70e04ee0e40bcccff0d44d2b334a04aa97b50957f04` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:41f6df00833fc2839cdfb70e04ee0e40bcccff0d44d2b334a04aa97b50957f04` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from f6a40f9 to abd7ee7.
-- d68968a: jsdocs: regenerate for console.midi asked on first use
-- b444566: Add @IF:ars@ and @ELSEIF:ars@ conditional display @-codes (#1491)
-- feb9ca8: xpbeep: wait for returned CoreAudio buffers in synchronous playback
-- 881e7ae: Bring the xptls library updates from replace-cryptlib to master
+- Synchronet master advanced from abd7ee7 to ec89870.
+- 133439b: Dice Warz II service: don't log an error at every services shutdown
+- 9f265fd: Detect 256-color and 24-bit color terminals; tell doors
+- f3da1ca: Palette fades: @FADEIN@/@FADEOUT@ and console.fade_in()/fade_out()
+- f289c60: Palette pulse: @PULSE:<color>@ and console.pulse()
 <!-- versions:end -->
 
 

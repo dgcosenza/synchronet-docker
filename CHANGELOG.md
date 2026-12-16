@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-ec89870] — 2026-12-16
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (ec89870)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from abd7ee7 to ec89870.
+  - 133439b: Dice Warz II service: don't log an error at every services shutdown
+  - 9f265fd: Detect 256-color and 24-bit color terminals; tell doors
+  - f3da1ca: Palette fades: @FADEIN@/@FADEOUT@ and console.fade_in()/fade_out()
+  - f289c60: Palette pulse: @PULSE:<color>@ and console.pulse()
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (32 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:41f6df00833fc2839cdfb70e04ee0e40bcccff0d44d2b334a04aa97b50957f04` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-abd7ee7] — 2026-12-14
 
 ### Automated Daily Build
