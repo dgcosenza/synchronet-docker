@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (ec89870)` |
+| Synchronet BBS | `3.22a (e17a584)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 140.9 MB` |
 | Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:41f6df00833fc2839cdfb70e04ee0e40bcccff0d44d2b334a04aa97b50957f04` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:41f6df00833fc2839cdfb70e04ee0e40bcccff0d44d2b334a04aa97b50957f04` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:41f6df00833fc2839cdfb70e04ee0e40bcccff0d44d2b334a04aa97b50957f04` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:64a9ddd55b6585ae8b2ff0a5f2f04a0a18037fc953ac9d7d1384ab4a9a1dcdf9` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:64a9ddd55b6585ae8b2ff0a5f2f04a0a18037fc953ac9d7d1384ab4a9a1dcdf9` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:64a9ddd55b6585ae8b2ff0a5f2f04a0a18037fc953ac9d7d1384ab4a9a1dcdf9` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from abd7ee7 to ec89870.
-- 133439b: Dice Warz II service: don't log an error at every services shutdown
-- 9f265fd: Detect 256-color and 24-bit color terminals; tell doors
-- f3da1ca: Palette fades: @FADEIN@/@FADEOUT@ and console.fade_in()/fade_out()
-- f289c60: Palette pulse: @PULSE:<color>@ and console.pulse()
+- Synchronet master advanced from ec89870 to e17a584.
+- 16dadbe: Spinning cursor: the frame-time prefix is @SPINDELAY:ms@
+- a937e05: DD Audio Player: Added a new virtual MIDI keyboard/piano screen
+- 8db2ec8: Merge branch 'dd_audio_player_virtual_midi_keyboard' into 'master'
+- d960291: Use a null SMTP reverse-path for delivery failure notices
 <!-- versions:end -->
 
 
