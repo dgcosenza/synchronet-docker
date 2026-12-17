@@ -53,24 +53,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (e17a584)` |
+| Synchronet BBS | `3.22a (49c5226)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 140.9 MB` |
-| Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:64a9ddd55b6585ae8b2ff0a5f2f04a0a18037fc953ac9d7d1384ab4a9a1dcdf9` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:64a9ddd55b6585ae8b2ff0a5f2f04a0a18037fc953ac9d7d1384ab4a9a1dcdf9` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:64a9ddd55b6585ae8b2ff0a5f2f04a0a18037fc953ac9d7d1384ab4a9a1dcdf9` |
+| Last verified build (UTC) | `2026-12-17` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:6ebffdea42c40176e67a57501ffe290942a355c51128cc564ab9ecf2501a8c3d` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:6ebffdea42c40176e67a57501ffe290942a355c51128cc564ab9ecf2501a8c3d` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:6ebffdea42c40176e67a57501ffe290942a355c51128cc564ab9ecf2501a8c3d` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (34 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from ec89870 to e17a584.
-- 16dadbe: Spinning cursor: the frame-time prefix is @SPINDELAY:ms@
-- a937e05: DD Audio Player: Added a new virtual MIDI keyboard/piano screen
-- 8db2ec8: Merge branch 'dd_audio_player_virtual_midi_keyboard' into 'master'
-- d960291: Use a null SMTP reverse-path for delivery failure notices
+- Synchronet master advanced from e17a584 to 49c5226.
+- 0e13d5b: New user prompts: say why an answer was refused, offer to cancel
+- 58b203a: New user: ask for a handle when the default one is taken
+- c80106d: Login: plainer default new-account offer
+- c3543ac: Tests: skip the login and new user prompt tests under jsdoor
 <!-- versions:end -->
 
 

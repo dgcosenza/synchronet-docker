@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-49c5226] — 2026-12-17
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (49c5226)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from e17a584 to 49c5226.
+  - 0e13d5b: New user prompts: say why an answer was refused, offer to cancel
+  - 58b203a: New user: ask for a handle when the default one is taken
+  - c80106d: Login: plainer default new-account offer
+  - c3543ac: Tests: skip the login and new user prompt tests under jsdoor
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (34 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:6ebffdea42c40176e67a57501ffe290942a355c51128cc564ab9ecf2501a8c3d` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-e17a584] — 2026-12-16
 
 ### Automated Daily Build
