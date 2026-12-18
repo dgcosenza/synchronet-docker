@@ -54,24 +54,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (49c5226)` |
+| Synchronet BBS | `3.22a (b3a657f)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 140.9 MB` |
-| Last verified build (UTC) | `2026-12-17` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:6ebffdea42c40176e67a57501ffe290942a355c51128cc564ab9ecf2501a8c3d` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:6ebffdea42c40176e67a57501ffe290942a355c51128cc564ab9ecf2501a8c3d` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:6ebffdea42c40176e67a57501ffe290942a355c51128cc564ab9ecf2501a8c3d` |
+| Uncompressed size (per arch) | `amd64: 141.0 MB` |
+| Last verified build (UTC) | `2026-12-18` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:07fb7324dd3d95f385b035e00637e0bb74596972f60ce4619e35649eecbcd66e` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:07fb7324dd3d95f385b035e00637e0bb74596972f60ce4619e35649eecbcd66e` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:07fb7324dd3d95f385b035e00637e0bb74596972f60ce4619e35649eecbcd66e` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (34 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from e17a584 to 49c5226.
-- 0e13d5b: New user prompts: say why an answer was refused, offer to cancel
-- 58b203a: New user: ask for a handle when the default one is taken
-- c80106d: Login: plainer default new-account offer
-- c3543ac: Tests: skip the login and new user prompt tests under jsdoor
+- Synchronet master advanced from 49c5226 to b3a657f.
+- d3ceccb: A blank optional real name becomes the alias, on the web and at logon
+- 0bf045e: New user: check the real name rules when aliases aren't allowed
+- 7e2423f: Loadable modules: fall back to the built-in code when a module is missing
+- 183767c: Uedit: Enter redraws the user without a pause prompt
 <!-- versions:end -->
 
 

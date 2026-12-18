@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-b3a657f] — 2026-12-18
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (b3a657f)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 49c5226 to b3a657f.
+  - d3ceccb: A blank optional real name becomes the alias, on the web and at logon
+  - 0bf045e: New user: check the real name rules when aliases aren't allowed
+  - 7e2423f: Loadable modules: fall back to the built-in code when a module is missing
+  - 183767c: Uedit: Enter redraws the user without a pause prompt
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (34 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:07fb7324dd3d95f385b035e00637e0bb74596972f60ce4619e35649eecbcd66e` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-49c5226] — 2026-12-17
 
 ### Automated Daily Build
