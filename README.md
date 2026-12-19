@@ -54,24 +54,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (b3a657f)` |
+| Synchronet BBS | `3.22a (dc3a159)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 141.0 MB` |
-| Last verified build (UTC) | `2026-12-18` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:07fb7324dd3d95f385b035e00637e0bb74596972f60ce4619e35649eecbcd66e` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:07fb7324dd3d95f385b035e00637e0bb74596972f60ce4619e35649eecbcd66e` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:07fb7324dd3d95f385b035e00637e0bb74596972f60ce4619e35649eecbcd66e` |
+| Last verified build (UTC) | `2026-12-19` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:f291132fe0bc92afcad992a12664b48a7fca5c9996345b16637b2bbf287f441b` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:f291132fe0bc92afcad992a12664b48a7fca5c9996345b16637b2bbf287f441b` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:f291132fe0bc92afcad992a12664b48a7fca5c9996345b16637b2bbf287f441b` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (34 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (36 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 49c5226 to b3a657f.
-- d3ceccb: A blank optional real name becomes the alias, on the web and at logon
-- 0bf045e: New user: check the real name rules when aliases aren't allowed
-- 7e2423f: Loadable modules: fall back to the built-in code when a module is missing
-- 183767c: Uedit: Enter redraws the user without a pause prompt
+- Synchronet master advanced from b3a657f to dc3a159.
+- 882d25d: uedit: the Spinning Cursor setting is now Animation
+- 7d4e7c7: UserEdit: name a mismatched sbbs.dll; close user.tab in the DLL
+- 88a7b41: UserEdit: Animation setting, Sound, QWK wrap/MIME and Language
+- 891b03d: Send CP437 to UTF-8 terminals as the standard Unicode characters
 <!-- versions:end -->
 
 

@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-dc3a159] — 2026-12-19
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (dc3a159)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from b3a657f to dc3a159.
+  - 882d25d: uedit: the Spinning Cursor setting is now Animation
+  - 7d4e7c7: UserEdit: name a mismatched sbbs.dll; close user.tab in the DLL
+  - 88a7b41: UserEdit: Animation setting, Sound, QWK wrap/MIME and Language
+  - 891b03d: Send CP437 to UTF-8 terminals as the standard Unicode characters
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (36 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:f291132fe0bc92afcad992a12664b48a7fca5c9996345b16637b2bbf287f441b` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-b3a657f] — 2026-12-18
 
 ### Automated Daily Build
