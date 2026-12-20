@@ -29,6 +29,7 @@
 [![Upstream License](https://img.shields.io/badge/upstream-GPL--2.0--or--later-green?logo=opensourceinitiative&logoColor=white)](https://www.synchro.net/copyright.html)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/synchronet-docker?logo=github)](https://github.com/dgcosenza/synchronet-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
+[![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
 A source-built, actively maintained container image for **Synchronet BBS** on **Debian 13 (trixie)**, maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -90,6 +91,8 @@ Identical signed OCI digests are published to **Docker Hub** (`dgcosenza/synchro
 | `latest` | Moving | Alias of `nightly` (never a frozen historical release). |
 
 Each published image records the exact Synchronet version, upstream commit SHA, and Deno version in its OCI labels (`org.opencontainers.image.*` and `io.github.dgcosenza.synchronet.*`). See [`CHANGELOG.md`](https://github.com/dgcosenza/synchronet-docker/blob/main/CHANGELOG.md) for recent default pins and release notes.
+
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin deployments by **registry digest** rather than pulling an unpinned moving tag:
 
