@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-e257376] — 2026-12-20
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (e257376)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from dc3a159 to e257376.
+  - 464f2fa: Move the system.lightbar_sounds note out of the get_hover() bullet
+  - 8f40296: frame.js: throw RangeError naming the display size when a frame won't fit
+  - 010ed27: Merge the Telnet terminal type and PETSCII window size waits
+  - 134eead: Pause prompt: keep its color when animations are off
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (36 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:2d5a2673bf006520296e2a17175b3827dff0795d715cc000557e9273b1d8f269` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-dc3a159] — 2026-12-19
 
 ### Automated Daily Build
