@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (e257376)` |
+| Synchronet BBS | `3.22a (fd70ff3)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 141.0 MB` |
-| Last verified build (UTC) | `2026-12-20` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:2d5a2673bf006520296e2a17175b3827dff0795d715cc000557e9273b1d8f269` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:2d5a2673bf006520296e2a17175b3827dff0795d715cc000557e9273b1d8f269` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:2d5a2673bf006520296e2a17175b3827dff0795d715cc000557e9273b1d8f269` |
+| Last verified build (UTC) | `2026-12-21` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:f6bc3a2bac07c3d8bf195fbb89efe391b21a6f9a7bf91b5a4ad8a1138c46fb7b` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:f6bc3a2bac07c3d8bf195fbb89efe391b21a6f9a7bf91b5a4ad8a1138c46fb7b` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:f6bc3a2bac07c3d8bf195fbb89efe391b21a6f9a7bf91b5a4ad8a1138c46fb7b` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (36 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from dc3a159 to e257376.
-- 464f2fa: Move the system.lightbar_sounds note out of the get_hover() bullet
-- 8f40296: frame.js: throw RangeError naming the display size when a frame won't fit
-- 010ed27: Merge the Telnet terminal type and PETSCII window size waits
-- 134eead: Pause prompt: keep its color when animations are off
+- Synchronet master advanced from e257376 to fd70ff3.
+- ed3869c: version.msg: a "Git" label in place of the GitLab URL; add a 40col variant
+- 26e3bc3: Rename the ContinuePrompt text string to MorePrompt
+- 78c69b5: Add the MoreQ text string ("More") for the screen-full pause's prompt
+- 2c390aa: @BOX@: no blank first row when @WORDWRAP@ follows the box code
 <!-- versions:end -->
 
 
