@@ -55,24 +55,23 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (fd70ff3)` |
+| Synchronet BBS | `3.22a (ed1989e)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 141.0 MB` |
 | Last verified build (UTC) | `2026-12-21` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:f6bc3a2bac07c3d8bf195fbb89efe391b21a6f9a7bf91b5a4ad8a1138c46fb7b` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:f6bc3a2bac07c3d8bf195fbb89efe391b21a6f9a7bf91b5a4ad8a1138c46fb7b` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:f6bc3a2bac07c3d8bf195fbb89efe391b21a6f9a7bf91b5a4ad8a1138c46fb7b` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:0ef9947bc522b0c63c8e3aff71dfdef4029335b25f387fc3279c93fd6e594a56` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:0ef9947bc522b0c63c8e3aff71dfdef4029335b25f387fc3279c93fd6e594a56` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:0ef9947bc522b0c63c8e3aff71dfdef4029335b25f387fc3279c93fd6e594a56` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (36 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from e257376 to fd70ff3.
-- ed3869c: version.msg: a "Git" label in place of the GitLab URL; add a 40col variant
-- 26e3bc3: Rename the ContinuePrompt text string to MorePrompt
-- 78c69b5: Add the MoreQ text string ("More") for the screen-full pause's prompt
-- 2c390aa: @BOX@: no blank first row when @WORDWRAP@ follows the box code
+- Synchronet master advanced from fd70ff3 to ed1989e.
+- 2ea858d: jsdocs: regenerate docs/jsobjs.* from the current spec tables
+- fc96a43: Update DeuceSSH to disconnect on repeated authentication service requests
+- ed1989e: Update DeuceSSH for server-side channel open refusal
 <!-- versions:end -->
 
 

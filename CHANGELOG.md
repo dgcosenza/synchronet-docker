@@ -17,20 +17,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
-## [3.22a-fd70ff3] — 2026-12-21
+## [3.22a-ed1989e] — 2026-12-21
 
 ### Automated Daily Build
-- Verified components: Synchronet BBS `3.22a (fd70ff3)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Verified components: Synchronet BBS `3.22a (ed1989e)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
 - Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
 - Upstream changes:
-  - Synchronet master advanced from e257376 to fd70ff3.
-  - ed3869c: version.msg: a "Git" label in place of the GitLab URL; add a 40col variant
-  - 26e3bc3: Rename the ContinuePrompt text string to MorePrompt
-  - 78c69b5: Add the MoreQ text string ("More") for the screen-full pause's prompt
-  - 2c390aa: @BOX@: no blank first row when @WORDWRAP@ follows the box code
+  - Synchronet master advanced from fd70ff3 to ed1989e.
+  - 2ea858d: jsdocs: regenerate docs/jsobjs.* from the current spec tables
+  - fc96a43: Update DeuceSSH to disconnect on repeated authentication service requests
+  - ed1989e: Update DeuceSSH for server-side channel open refusal
 - Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (36 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:f6bc3a2bac07c3d8bf195fbb89efe391b21a6f9a7bf91b5a4ad8a1138c46fb7b` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:0ef9947bc522b0c63c8e3aff71dfdef4029335b25f387fc3279c93fd6e594a56` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ---
 
 ## [3.22a-e257376] — 2026-12-20
