@@ -55,23 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (ed1989e)` |
+| Synchronet BBS | `3.22a (323b3d0)` |
 | Deno | `2.9.9` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 141.0 MB` |
-| Last verified build (UTC) | `2026-12-21` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:0ef9947bc522b0c63c8e3aff71dfdef4029335b25f387fc3279c93fd6e594a56` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:0ef9947bc522b0c63c8e3aff71dfdef4029335b25f387fc3279c93fd6e594a56` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:0ef9947bc522b0c63c8e3aff71dfdef4029335b25f387fc3279c93fd6e594a56` |
+| Last verified build (UTC) | `2026-12-22` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:542cae7d36e7a2743c25d48306f6d57e362ba07aa0166051d2a97f53b1a63993` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:542cae7d36e7a2743c25d48306f6d57e362ba07aa0166051d2a97f53b1a63993` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:542cae7d36e7a2743c25d48306f6d57e362ba07aa0166051d2a97f53b1a63993` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (36 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from fd70ff3 to ed1989e.
-- 2ea858d: jsdocs: regenerate docs/jsobjs.* from the current spec tables
-- fc96a43: Update DeuceSSH to disconnect on repeated authentication service requests
-- ed1989e: Update DeuceSSH for server-side channel open refusal
+- Synchronet master advanced from ed1989e to 323b3d0.
+- db39d15: Terminal Server: restore Telnet BINARY mode correctly after a transfer
+- 6b91f29: telnet_gate: drop only the LF of a CRLF with TG_NOLF
+- 7a725f2: telnet_gate: send the rest of the caller's input after a partial send
+- b9d4bd0: telnet_gate: send a Telnet client's CR NUL as CR alone with TG_NOLF
 <!-- versions:end -->
 
 

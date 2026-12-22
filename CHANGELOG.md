@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-323b3d0] — 2026-12-22
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (323b3d0)`, Deno `2.9.9`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from ed1989e to 323b3d0.
+  - db39d15: Terminal Server: restore Telnet BINARY mode correctly after a transfer
+  - 6b91f29: telnet_gate: drop only the LF of a CRLF with TG_NOLF
+  - 7a725f2: telnet_gate: send the rest of the caller's input after a partial send
+  - b9d4bd0: telnet_gate: send a Telnet client's CR NUL as CR alone with TG_NOLF
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (36 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:542cae7d36e7a2743c25d48306f6d57e362ba07aa0166051d2a97f53b1a63993` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-ed1989e] — 2026-12-21
 
 ### Automated Daily Build
