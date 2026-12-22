@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (323b3d0)` |
-| Deno | `2.9.9` |
+| Synchronet BBS | `3.22a (3071f81)` |
+| Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 141.0 MB` |
+| Uncompressed size (per arch) | `amd64: 140.9 MB` |
 | Last verified build (UTC) | `2026-12-22` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:542cae7d36e7a2743c25d48306f6d57e362ba07aa0166051d2a97f53b1a63993` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:542cae7d36e7a2743c25d48306f6d57e362ba07aa0166051d2a97f53b1a63993` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:542cae7d36e7a2743c25d48306f6d57e362ba07aa0166051d2a97f53b1a63993` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:d7a649ca0dfea8defb48420bb0119b1f724ddfed3c03ad673eb8ab57d55fdfb4` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:d7a649ca0dfea8defb48420bb0119b1f724ddfed3c03ad673eb8ab57d55fdfb4` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:d7a649ca0dfea8defb48420bb0119b1f724ddfed3c03ad673eb8ab57d55fdfb4` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (36 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (37 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from ed1989e to 323b3d0.
-- db39d15: Terminal Server: restore Telnet BINARY mode correctly after a transfer
-- 6b91f29: telnet_gate: drop only the LF of a CRLF with TG_NOLF
-- 7a725f2: telnet_gate: send the rest of the caller's input after a partial send
-- b9d4bd0: telnet_gate: send a Telnet client's CR NUL as CR alone with TG_NOLF
+- Synchronet master advanced from 323b3d0 to 3071f81.
+- eecc0e3: Update DeuceSSH for channel setup status and critical diagnostics
+- cabed4b: menu_exists(): rule out a missing full-path file with one directory scan
+- e635549: Tidy the spacing of info screens and message-scan status lines
+- 1777d4c: Socket.listen(): honor the backlog argument
 <!-- versions:end -->
 
 
