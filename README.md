@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (6301be7)` |
+| Synchronet BBS | `3.22a (b0ecdfd)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 139.5 MB` |
 | Last verified build (UTC) | `2026-12-23` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:a6e8f40d0199c4fef8c3cd2808fd2ab9b7b971c5ad572ebf961c50f806b09031` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:a6e8f40d0199c4fef8c3cd2808fd2ab9b7b971c5ad572ebf961c50f806b09031` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:a6e8f40d0199c4fef8c3cd2808fd2ab9b7b971c5ad572ebf961c50f806b09031` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:43c827d07d0e7c44afd18a5fb4db35c85467be883a0ba627e217e59dd1f21424` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:43c827d07d0e7c44afd18a5fb4db35c85467be883a0ba627e217e59dd1f21424` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:43c827d07d0e7c44afd18a5fb4db35c85467be883a0ba627e217e59dd1f21424` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 3071f81 to 6301be7.
-- d8aa1f1: Support partial birth dates: year only, or year and month (#326)
-- c067965: Merge branch 'nelgin/univiewer-albumart' into 'master'
-- f2cba6d: DD Arc Viewer: When checking the Viewable File Types configurations, use the ARS specified there
-- 6301be7: Merge branch 'dd_arc_viewer_dd_file_type_ars' into 'master'
+- Synchronet master advanced from 6301be7 to b0ecdfd.
+- 3a46c02: New gender_hotkey option to answer the gender question with a single key
+- 6ad14b4: New user e-mail question: reject text that is not an address at all
+- e851d8d: jsdocs: regenerate docs/jsobjs.* from the current spec tables
+- 5e966ee: Add opt-in SHA-1 compatibility for legacy SSH clients
 <!-- versions:end -->
 
 
