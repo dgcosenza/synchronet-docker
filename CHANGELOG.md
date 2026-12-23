@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-6301be7] — 2026-12-23
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (6301be7)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 3071f81 to 6301be7.
+  - d8aa1f1: Support partial birth dates: year only, or year and month (#326)
+  - c067965: Merge branch 'nelgin/univiewer-albumart' into 'master'
+  - f2cba6d: DD Arc Viewer: When checking the Viewable File Types configurations, use the ARS specified there
+  - 6301be7: Merge branch 'dd_arc_viewer_dd_file_type_ars' into 'master'
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (38 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:a6e8f40d0199c4fef8c3cd2808fd2ab9b7b971c5ad572ebf961c50f806b09031` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-3071f81] — 2026-12-22
 
 ### Automated Daily Build

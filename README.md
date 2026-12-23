@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (3071f81)` |
+| Synchronet BBS | `3.22a (6301be7)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 140.9 MB` |
-| Last verified build (UTC) | `2026-12-22` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:d7a649ca0dfea8defb48420bb0119b1f724ddfed3c03ad673eb8ab57d55fdfb4` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:d7a649ca0dfea8defb48420bb0119b1f724ddfed3c03ad673eb8ab57d55fdfb4` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:d7a649ca0dfea8defb48420bb0119b1f724ddfed3c03ad673eb8ab57d55fdfb4` |
+| Uncompressed size (per arch) | `amd64: 139.5 MB` |
+| Last verified build (UTC) | `2026-12-23` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:a6e8f40d0199c4fef8c3cd2808fd2ab9b7b971c5ad572ebf961c50f806b09031` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:a6e8f40d0199c4fef8c3cd2808fd2ab9b7b971c5ad572ebf961c50f806b09031` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:a6e8f40d0199c4fef8c3cd2808fd2ab9b7b971c5ad572ebf961c50f806b09031` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (37 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 323b3d0 to 3071f81.
-- eecc0e3: Update DeuceSSH for channel setup status and critical diagnostics
-- cabed4b: menu_exists(): rule out a missing full-path file with one directory scan
-- e635549: Tidy the spacing of info screens and message-scan status lines
-- 1777d4c: Socket.listen(): honor the backlog argument
+- Synchronet master advanced from 3071f81 to 6301be7.
+- d8aa1f1: Support partial birth dates: year only, or year and month (#326)
+- c067965: Merge branch 'nelgin/univiewer-albumart' into 'master'
+- f2cba6d: DD Arc Viewer: When checking the Viewable File Types configurations, use the ARS specified there
+- 6301be7: Merge branch 'dd_arc_viewer_dd_file_type_ars' into 'master'
 <!-- versions:end -->
 
 
