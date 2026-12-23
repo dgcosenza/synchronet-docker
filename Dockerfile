@@ -57,7 +57,7 @@ RUN set -eux; \
     apt-get update; \
     apt-get -y upgrade; \
     apt-get install -y --no-install-recommends \
-      build-essential git libarchive-dev libffi-dev libncurses-dev \
+      build-essential cmake git libarchive-dev libffi-dev libncurses-dev \
       libnspr4-dev libssl-dev patch perl pkgconf python3 unzip zlib1g-dev; \
     apt-get clean; \
     rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*; \
