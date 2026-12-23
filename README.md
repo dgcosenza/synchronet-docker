@@ -55,24 +55,21 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (b0ecdfd)` |
+| Synchronet BBS | `3.22a (3d018d9)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 139.5 MB` |
 | Last verified build (UTC) | `2026-12-23` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:43c827d07d0e7c44afd18a5fb4db35c85467be883a0ba627e217e59dd1f21424` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:43c827d07d0e7c44afd18a5fb4db35c85467be883a0ba627e217e59dd1f21424` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:43c827d07d0e7c44afd18a5fb4db35c85467be883a0ba627e217e59dd1f21424` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:08142a1b09681904969207af46efecc0e6d2a87d013f9c680c6d805e1c4ed56d` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:08142a1b09681904969207af46efecc0e6d2a87d013f9c680c6d805e1c4ed56d` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:08142a1b09681904969207af46efecc0e6d2a87d013f9c680c6d805e1c4ed56d` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 6301be7 to b0ecdfd.
-- 3a46c02: New gender_hotkey option to answer the gender question with a single key
-- 6ad14b4: New user e-mail question: reject text that is not an address at all
-- e851d8d: jsdocs: regenerate docs/jsobjs.* from the current spec tables
-- 5e966ee: Add opt-in SHA-1 compatibility for legacy SSH clients
+- Synchronet master advanced from b0ecdfd to 3d018d9.
+- 3d018d9: Update DeuceSSH to fix Clang 21 narrowing warnings in ML-KEM and SNTRUP
 <!-- versions:end -->
 
 

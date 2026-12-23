@@ -17,19 +17,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
-## [3.22a-b0ecdfd] — 2026-12-23
+## [3.22a-3d018d9] — 2026-12-23
 
 ### Automated Daily Build
-- Verified components: Synchronet BBS `3.22a (b0ecdfd)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Verified components: Synchronet BBS `3.22a (3d018d9)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
 - Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
 - Upstream changes:
-  - Synchronet master advanced from 6301be7 to b0ecdfd.
-  - 3a46c02: New gender_hotkey option to answer the gender question with a single key
-  - 6ad14b4: New user e-mail question: reject text that is not an address at all
-  - e851d8d: jsdocs: regenerate docs/jsobjs.* from the current spec tables
-  - 5e966ee: Add opt-in SHA-1 compatibility for legacy SSH clients
+  - Synchronet master advanced from b0ecdfd to 3d018d9.
+  - 3d018d9: Update DeuceSSH to fix Clang 21 narrowing warnings in ML-KEM and SNTRUP
 - Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (38 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:43c827d07d0e7c44afd18a5fb4db35c85467be883a0ba627e217e59dd1f21424` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:08142a1b09681904969207af46efecc0e6d2a87d013f9c680c6d805e1c4ed56d` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ---
 
 ## [3.22a-3071f81] — 2026-12-22
