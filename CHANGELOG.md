@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-8d71273] — 2026-12-24
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (8d71273)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 3d018d9 to 8d71273.
+  - fb1e7a4: docs: Windows installs need the current VC++ x86 redistributable
+  - 0469864: newuser.js: offer new users the Avatar Chooser instead of forcing it
+  - a51a338: Fix parallel and incremental GNU make dependencies for Synchronet
+  - 134cead: Compile Synchronet Git metadata once in build_info.o
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (38 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:e37652d128499bc34aa3c7461b39e3bcd599e5cfe37b50420fdfcd9bcec6b3bf` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-3d018d9] — 2026-12-23
 
 ### Automated Daily Build

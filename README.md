@@ -55,21 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (3d018d9)` |
+| Synchronet BBS | `3.22a (8d71273)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 139.5 MB` |
-| Last verified build (UTC) | `2026-12-23` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:08142a1b09681904969207af46efecc0e6d2a87d013f9c680c6d805e1c4ed56d` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:08142a1b09681904969207af46efecc0e6d2a87d013f9c680c6d805e1c4ed56d` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:08142a1b09681904969207af46efecc0e6d2a87d013f9c680c6d805e1c4ed56d` |
+| Last verified build (UTC) | `2026-12-24` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:e37652d128499bc34aa3c7461b39e3bcd599e5cfe37b50420fdfcd9bcec6b3bf` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:e37652d128499bc34aa3c7461b39e3bcd599e5cfe37b50420fdfcd9bcec6b3bf` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:e37652d128499bc34aa3c7461b39e3bcd599e5cfe37b50420fdfcd9bcec6b3bf` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from b0ecdfd to 3d018d9.
-- 3d018d9: Update DeuceSSH to fix Clang 21 narrowing warnings in ML-KEM and SNTRUP
+- Synchronet master advanced from 3d018d9 to 8d71273.
+- fb1e7a4: docs: Windows installs need the current VC++ x86 redistributable
+- 0469864: newuser.js: offer new users the Avatar Chooser instead of forcing it
+- a51a338: Fix parallel and incremental GNU make dependencies for Synchronet
+- 134cead: Compile Synchronet Git metadata once in build_info.o
 <!-- versions:end -->
 
 
