@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (8d71273)` |
+| Synchronet BBS | `3.22a (5786b21)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 139.5 MB` |
+| Uncompressed size (per arch) | `amd64: 139.6 MB` |
 | Last verified build (UTC) | `2026-12-24` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:e37652d128499bc34aa3c7461b39e3bcd599e5cfe37b50420fdfcd9bcec6b3bf` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:e37652d128499bc34aa3c7461b39e3bcd599e5cfe37b50420fdfcd9bcec6b3bf` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:e37652d128499bc34aa3c7461b39e3bcd599e5cfe37b50420fdfcd9bcec6b3bf` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:b0435c0fb9178c34fd2236fe764cf71c4f32633ab427a6e1f1643d3f81858788` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:b0435c0fb9178c34fd2236fe764cf71c4f32633ab427a6e1f1643d3f81858788` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:b0435c0fb9178c34fd2236fe764cf71c4f32633ab427a6e1f1643d3f81858788` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 3d018d9 to 8d71273.
-- fb1e7a4: docs: Windows installs need the current VC++ x86 redistributable
-- 0469864: newuser.js: offer new users the Avatar Chooser instead of forcing it
-- a51a338: Fix parallel and incremental GNU make dependencies for Synchronet
-- 134cead: Compile Synchronet Git metadata once in build_info.o
+- Synchronet master advanced from 8d71273 to 5786b21.
+- b5d60e7: Let BinkIT borrow a SEXPOTS line and defer when it is busy
+- 7263bfd: Half-close SEXPOTS callout data on carrier loss
+- fed4136: Bound SEXPOTS callout drains and preserve final BinkIT acknowledgments
+- 50fb8e5: Fix Win32 ssize_t conflicts and match D-Modem's Botan linkage
 <!-- versions:end -->
 
 
