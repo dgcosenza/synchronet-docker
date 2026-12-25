@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (5786b21)` |
+| Synchronet BBS | `3.22a (219ad0a)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 139.6 MB` |
-| Last verified build (UTC) | `2026-12-24` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:b0435c0fb9178c34fd2236fe764cf71c4f32633ab427a6e1f1643d3f81858788` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:b0435c0fb9178c34fd2236fe764cf71c4f32633ab427a6e1f1643d3f81858788` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:b0435c0fb9178c34fd2236fe764cf71c4f32633ab427a6e1f1643d3f81858788` |
+| Uncompressed size (per arch) | `amd64: 139.7 MB` |
+| Last verified build (UTC) | `2026-12-25` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:f5b29c20b686f18c9f5f682c14e7421b8d50e2e974effe38949cec95d0ad248c` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:f5b29c20b686f18c9f5f682c14e7421b8d50e2e974effe38949cec95d0ad248c` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:f5b29c20b686f18c9f5f682c14e7421b8d50e2e974effe38949cec95d0ad248c` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 8d71273 to 5786b21.
-- b5d60e7: Let BinkIT borrow a SEXPOTS line and defer when it is busy
-- 7263bfd: Half-close SEXPOTS callout data on carrier loss
-- fed4136: Bound SEXPOTS callout drains and preserve final BinkIT acknowledgments
-- 50fb8e5: Fix Win32 ssize_t conflicts and match D-Modem's Botan linkage
+- Synchronet master advanced from 5786b21 to 219ad0a.
+- bf103a9: sbbs: Record ownership and style invariants (CIDs 664498, 664505, 664506)
+- ef4e484: scfg: fix null pointer issues in fixed events (CIDs 664554, 664555)
+- 4cbf4ed: Fix stack overflows in xp_asprintf format specifier parsing
+- df908c9: Fix reordered arguments in xp_vasprintf()
 <!-- versions:end -->
 
 
