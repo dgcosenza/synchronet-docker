@@ -55,24 +55,21 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (219ad0a)` |
+| Synchronet BBS | `3.22a (fffc0af)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 139.7 MB` |
 | Last verified build (UTC) | `2026-12-25` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:f5b29c20b686f18c9f5f682c14e7421b8d50e2e974effe38949cec95d0ad248c` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:f5b29c20b686f18c9f5f682c14e7421b8d50e2e974effe38949cec95d0ad248c` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:f5b29c20b686f18c9f5f682c14e7421b8d50e2e974effe38949cec95d0ad248c` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:3476fe67a4dd28687a5d5f1e530c63d1b7087b475532eaac0eaa49a22d4f5306` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:3476fe67a4dd28687a5d5f1e530c63d1b7087b475532eaac0eaa49a22d4f5306` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:3476fe67a4dd28687a5d5f1e530c63d1b7087b475532eaac0eaa49a22d4f5306` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 5786b21 to 219ad0a.
-- bf103a9: sbbs: Record ownership and style invariants (CIDs 664498, 664505, 664506)
-- ef4e484: scfg: fix null pointer issues in fixed events (CIDs 664554, 664555)
-- 4cbf4ed: Fix stack overflows in xp_asprintf format specifier parsing
-- df908c9: Fix reordered arguments in xp_vasprintf()
+- Synchronet master advanced from 219ad0a to fffc0af.
+- fffc0af: FTS1: Block high-cost modem destinations by default
 <!-- versions:end -->
 
 
