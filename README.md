@@ -55,21 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (fffc0af)` |
+| Synchronet BBS | `3.22a (497459c)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 139.7 MB` |
-| Last verified build (UTC) | `2026-12-25` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:3476fe67a4dd28687a5d5f1e530c63d1b7087b475532eaac0eaa49a22d4f5306` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:3476fe67a4dd28687a5d5f1e530c63d1b7087b475532eaac0eaa49a22d4f5306` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:3476fe67a4dd28687a5d5f1e530c63d1b7087b475532eaac0eaa49a22d4f5306` |
+| Last verified build (UTC) | `2026-12-26` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:9908e825641f92fab7635a76d8a01793aa93711804823459d2fefc458bff99e5` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:9908e825641f92fab7635a76d8a01793aa93711804823459d2fefc458bff99e5` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:9908e825641f92fab7635a76d8a01793aa93711804823459d2fefc458bff99e5` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 219ad0a to fffc0af.
-- fffc0af: FTS1: Block high-cost modem destinations by default
+- Synchronet master advanced from fffc0af to 497459c.
+- c4d3285: Limit TLSErrorLevel to peer failures in the web and mail servers
+- 62c0b24: v322_new.md: add the missed shutdown and forced event fixes
+- c37da29: sbbs3: Don't define HAS_VSTAT in text-only CMake builds (issue #1576)
+- 20960b9: sbbs3: Add 'make USE_CMAKE=1', to build with CMake (issue #1576)
 <!-- versions:end -->
 
 
