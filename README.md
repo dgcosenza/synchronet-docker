@@ -61,18 +61,11 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 139.7 MB` |
 | Last verified build (UTC) | `2026-12-26` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:9908e825641f92fab7635a76d8a01793aa93711804823459d2fefc458bff99e5` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:9908e825641f92fab7635a76d8a01793aa93711804823459d2fefc458bff99e5` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:9908e825641f92fab7635a76d8a01793aa93711804823459d2fefc458bff99e5` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:b74e8a44ff25d26e2cafe25263a1e2533f7b7531d148e159c276aaed4d679833` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:b74e8a44ff25d26e2cafe25263a1e2533f7b7531d148e159c276aaed4d679833` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:b74e8a44ff25d26e2cafe25263a1e2533f7b7531d148e159c276aaed4d679833` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
-
-**Recent upstream changes:**
-- Synchronet master advanced from fffc0af to 497459c.
-- c4d3285: Limit TLSErrorLevel to peer failures in the web and mail servers
-- 62c0b24: v322_new.md: add the missed shutdown and forced event fixes
-- c37da29: sbbs3: Don't define HAS_VSTAT in text-only CMake builds (issue #1576)
-- 20960b9: sbbs3: Add 'make USE_CMAKE=1', to build with CMake (issue #1576)
 <!-- versions:end -->
 
 

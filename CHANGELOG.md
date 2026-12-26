@@ -22,15 +22,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 ### Automated Daily Build
 - Verified components: Synchronet BBS `3.22a (497459c)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
 - Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
-- Upstream changes:
-  - Synchronet master advanced from fffc0af to 497459c.
-  - c4d3285: Limit TLSErrorLevel to peer failures in the web and mail servers
-  - 62c0b24: v322_new.md: add the missed shutdown and forced event fixes
-  - c37da29: sbbs3: Don't define HAS_VSTAT in text-only CMake builds (issue #1576)
-  - 20960b9: sbbs3: Add 'make USE_CMAKE=1', to build with CMake (issue #1576)
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
 - Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (38 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:9908e825641f92fab7635a76d8a01793aa93711804823459d2fefc458bff99e5` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:b74e8a44ff25d26e2cafe25263a1e2533f7b7531d148e159c276aaed4d679833` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ---
 
 ## [3.22a-fffc0af] — 2026-12-25
