@@ -55,17 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (497459c)` |
+| Synchronet BBS | `3.22a (ec922cc)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 139.7 MB` |
-| Last verified build (UTC) | `2026-12-26` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:b74e8a44ff25d26e2cafe25263a1e2533f7b7531d148e159c276aaed4d679833` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:b74e8a44ff25d26e2cafe25263a1e2533f7b7531d148e159c276aaed4d679833` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:b74e8a44ff25d26e2cafe25263a1e2533f7b7531d148e159c276aaed4d679833` |
+| Uncompressed size (per arch) | `amd64: 141.7 MB` |
+| Last verified build (UTC) | `2026-12-27` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:303ec81f091467dfaa62f3c88810f97e7a43118db70ae825e89428b2e83ecd61` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:303ec81f091467dfaa62f3c88810f97e7a43118db70ae825e89428b2e83ecd61` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:303ec81f091467dfaa62f3c88810f97e7a43118db70ae825e89428b2e83ecd61` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
+
+**Recent upstream changes:**
+- Synchronet master advanced from 497459c to ec922cc.
+- d316d86: Chat channel list: no Cost column when no joinable channel has a cost
+- 191f1b7: Multinode chat: clearer menu, command prompt and channel list
+- 0af314b: Remove files committed by mistake in the chat channel list commit
+- 00006d2: jsdocs: regenerate docs/jsobjs.* from the current spec tables
 <!-- versions:end -->
 
 

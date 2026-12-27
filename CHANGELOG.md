@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-ec922cc] — 2026-12-27
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (ec922cc)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 497459c to ec922cc.
+  - d316d86: Chat channel list: no Cost column when no joinable channel has a cost
+  - 191f1b7: Multinode chat: clearer menu, command prompt and channel list
+  - 0af314b: Remove files committed by mistake in the chat channel list commit
+  - 00006d2: jsdocs: regenerate docs/jsobjs.* from the current spec tables
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (38 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:303ec81f091467dfaa62f3c88810f97e7a43118db70ae825e89428b2e83ecd61` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-497459c] — 2026-12-26
 
 ### Automated Daily Build

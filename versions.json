@@ -4,28 +4,28 @@
   "upstream_license": "GPL-2.0-or-later",
   "packaging_license": "MIT",
   "upstream_version": "3.22a",
-  "upstream_commit": "497459cdb248eee4b3d2881751494a733bd5fe57",
-  "changelog_version": "3.22a-497459c",
+  "upstream_commit": "ec922cc6528fb987592ffb5c719b75c2e91c9350",
+  "changelog_version": "3.22a-ec922cc",
   "architectures": [
     "linux/amd64"
   ],
   "sizes_mb": {
-    "amd64": "139.7"
+    "amd64": "141.7"
   },
   "signed": true,
   "slsa_provenance": true,
   "components": {
-    "Synchronet BBS": "3.22a (497459c)",
+    "Synchronet BBS": "3.22a (ec922cc)",
     "Deno": "2.9.10",
     "Base OS": "Debian 13.8 (debian:13.8-slim)"
   },
   "base_image": "debian:13.8-slim",
   "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-26",
-  "built_at_utc": "2026-12-26T18:14:35Z",
-  "image_digest": "dgcosenza/synchronet@sha256:b74e8a44ff25d26e2cafe25263a1e2533f7b7531d148e159c276aaed4d679833",
-  "ghcr_digest": "ghcr.io/dgcosenza/synchronet@sha256:b74e8a44ff25d26e2cafe25263a1e2533f7b7531d148e159c276aaed4d679833",
+  "build_date": "2026-12-27",
+  "built_at_utc": "2026-12-27T18:31:59Z",
+  "image_digest": "dgcosenza/synchronet@sha256:303ec81f091467dfaa62f3c88810f97e7a43118db70ae825e89428b2e83ecd61",
+  "ghcr_digest": "ghcr.io/dgcosenza/synchronet@sha256:303ec81f091467dfaa62f3c88810f97e7a43118db70ae825e89428b2e83ecd61",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
