@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-8031baa] — 2026-12-28
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (8031baa)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from ec922cc to 8031baa.
+  - 3786d9c: SyncMOO1: Fix "V11.LBX not found!" at startup on Windows
+  - a1aa577: Installers: leave out files that few or no sysops need
+  - fdb90f0: Update DeuceSSH for orderly peer EOF and example server shutdown
+  - 3382ee0: Distinguish orderly SSH peer closes from receive failures
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (38 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:acbcb933f657f14167a6d43d1d531f24c06ab921945364860fffaba2b3a461b5` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-ec922cc] — 2026-12-27
 
 ### Automated Daily Build

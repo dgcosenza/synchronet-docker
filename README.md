@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (ec922cc)` |
+| Synchronet BBS | `3.22a (8031baa)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 141.7 MB` |
-| Last verified build (UTC) | `2026-12-27` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:303ec81f091467dfaa62f3c88810f97e7a43118db70ae825e89428b2e83ecd61` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:303ec81f091467dfaa62f3c88810f97e7a43118db70ae825e89428b2e83ecd61` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:303ec81f091467dfaa62f3c88810f97e7a43118db70ae825e89428b2e83ecd61` |
+| Last verified build (UTC) | `2026-12-28` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:acbcb933f657f14167a6d43d1d531f24c06ab921945364860fffaba2b3a461b5` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:acbcb933f657f14167a6d43d1d531f24c06ab921945364860fffaba2b3a461b5` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:acbcb933f657f14167a6d43d1d531f24c06ab921945364860fffaba2b3a461b5` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 497459c to ec922cc.
-- d316d86: Chat channel list: no Cost column when no joinable channel has a cost
-- 191f1b7: Multinode chat: clearer menu, command prompt and channel list
-- 0af314b: Remove files committed by mistake in the chat channel list commit
-- 00006d2: jsdocs: regenerate docs/jsobjs.* from the current spec tables
+- Synchronet master advanced from ec922cc to 8031baa.
+- 3786d9c: SyncMOO1: Fix "V11.LBX not found!" at startup on Windows
+- a1aa577: Installers: leave out files that few or no sysops need
+- fdb90f0: Update DeuceSSH for orderly peer EOF and example server shutdown
+- 3382ee0: Distinguish orderly SSH peer closes from receive failures
 <!-- versions:end -->
 
 
