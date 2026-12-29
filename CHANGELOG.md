@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-35dcf25] — 2026-12-29
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (35dcf25)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 8031baa to 35dcf25.
+  - 24ef71d: Game doors: download the Windows executables when installing
+  - b6bca07: jsdocs: regenerate docs/jsobjs.* from the current spec tables
+  - f7d7b47: avatar_lib: don't draw avatars on terminals without cursor positioning
+  - db58787: Lightbar: support SyncTERM gamepads in lbshell
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (38 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:bf15f2e6a33ee2d860627988a34814241266b67d95c3d0a998420dcea2b03d2a` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-8031baa] — 2026-12-28
 
 ### Automated Daily Build
