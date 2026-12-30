@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-65d217f] — 2026-12-30
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (65d217f)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 35dcf25 to 65d217f.
+  - a91b3eb: jsdocs: regenerate docs/jsobjs.* from the current spec tables
+  - f96848c: Cast Ballot loadable module, and votepoll.js to vote in polls with
+  - 77e14bb: readmsgs.cpp: use MIN(), as MSVC can't parse std::min() here
+  - 8d44ea1: CI: Merge windows-x86 [sbbs-cmake] into [sbbs]
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (39 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:0ccf037725124750cf4d0d136d2f38b4b26703569823e5df277f3aaf8a6fda37` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-35dcf25] — 2026-12-29
 
 ### Automated Daily Build

@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (35dcf25)` |
+| Synchronet BBS | `3.22a (65d217f)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 141.8 MB` |
-| Last verified build (UTC) | `2026-12-29` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:bf15f2e6a33ee2d860627988a34814241266b67d95c3d0a998420dcea2b03d2a` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:bf15f2e6a33ee2d860627988a34814241266b67d95c3d0a998420dcea2b03d2a` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:bf15f2e6a33ee2d860627988a34814241266b67d95c3d0a998420dcea2b03d2a` |
+| Last verified build (UTC) | `2026-12-30` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:0ccf037725124750cf4d0d136d2f38b4b26703569823e5df277f3aaf8a6fda37` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:0ccf037725124750cf4d0d136d2f38b4b26703569823e5df277f3aaf8a6fda37` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:0ccf037725124750cf4d0d136d2f38b4b26703569823e5df277f3aaf8a6fda37` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (38 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (39 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 8031baa to 35dcf25.
-- 24ef71d: Game doors: download the Windows executables when installing
-- b6bca07: jsdocs: regenerate docs/jsobjs.* from the current spec tables
-- f7d7b47: avatar_lib: don't draw avatars on terminals without cursor positioning
-- db58787: Lightbar: support SyncTERM gamepads in lbshell
+- Synchronet master advanced from 35dcf25 to 65d217f.
+- a91b3eb: jsdocs: regenerate docs/jsobjs.* from the current spec tables
+- f96848c: Cast Ballot loadable module, and votepoll.js to vote in polls with
+- 77e14bb: readmsgs.cpp: use MIN(), as MSVC can't parse std::min() here
+- 8d44ea1: CI: Merge windows-x86 [sbbs-cmake] into [sbbs]
 <!-- versions:end -->
 
 
