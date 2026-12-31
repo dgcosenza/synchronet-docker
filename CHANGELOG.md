@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-42a90a2] — 2026-12-31
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (42a90a2)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 65d217f to 42a90a2.
+  - 2ea6cc9: playmidi.js: read more MIDI files, add -r to play on the user's terminal
+  - d2d343d: fileinfo.js: use midi_lib.js, list the instruments of MIDI files
+  - f5f2d66: cterm_lib.js: wait longer for a MIDI file to start playing
+  - 89dd693: midi_lib.js: fix short drum notes that overlap, and use less memory
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (39 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:95cc11f917251262aa4be98fcd98567a27bd780dd126d8d926e9153cb0ccb5dc` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-65d217f] — 2026-12-30
 
 ### Automated Daily Build

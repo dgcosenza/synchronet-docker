@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (65d217f)` |
+| Synchronet BBS | `3.22a (42a90a2)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
-| Uncompressed size (per arch) | `amd64: 141.8 MB` |
-| Last verified build (UTC) | `2026-12-30` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:0ccf037725124750cf4d0d136d2f38b4b26703569823e5df277f3aaf8a6fda37` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:0ccf037725124750cf4d0d136d2f38b4b26703569823e5df277f3aaf8a6fda37` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:0ccf037725124750cf4d0d136d2f38b4b26703569823e5df277f3aaf8a6fda37` |
+| Uncompressed size (per arch) | `amd64: 141.9 MB` |
+| Last verified build (UTC) | `2026-12-31` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:95cc11f917251262aa4be98fcd98567a27bd780dd126d8d926e9153cb0ccb5dc` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:95cc11f917251262aa4be98fcd98567a27bd780dd126d8d926e9153cb0ccb5dc` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:95cc11f917251262aa4be98fcd98567a27bd780dd126d8d926e9153cb0ccb5dc` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (39 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 35dcf25 to 65d217f.
-- a91b3eb: jsdocs: regenerate docs/jsobjs.* from the current spec tables
-- f96848c: Cast Ballot loadable module, and votepoll.js to vote in polls with
-- 77e14bb: readmsgs.cpp: use MIN(), as MSVC can't parse std::min() here
-- 8d44ea1: CI: Merge windows-x86 [sbbs-cmake] into [sbbs]
+- Synchronet master advanced from 65d217f to 42a90a2.
+- 2ea6cc9: playmidi.js: read more MIDI files, add -r to play on the user's terminal
+- d2d343d: fileinfo.js: use midi_lib.js, list the instruments of MIDI files
+- f5f2d66: cterm_lib.js: wait longer for a MIDI file to start playing
+- 89dd693: midi_lib.js: fix short drum notes that overlap, and use less memory
 <!-- versions:end -->
 
 
