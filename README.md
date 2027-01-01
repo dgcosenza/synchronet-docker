@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Gaming & Retro):** Classic multi-node Bulletin Board System (BBS) server supporting Telnet, SSH, RLogin, HTTP/HTTPS, FTN echomail, and retro ANSI door games.
+
 A source-built, actively maintained container image for **Synchronet BBS** on **Debian 13 (trixie)**, maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/synchronet`](https://hub.docker.com/r/dgcosenza/synchronet)
@@ -40,7 +42,6 @@ A source-built, actively maintained container image for **Synchronet BBS** on **
 - **Upstream Application:** [`SynchronetBBS/sbbs`](https://github.com/SynchronetBBS/sbbs) (mirror of [`gitlab.synchro.net/main/sbbs`](https://gitlab.synchro.net/main/sbbs))
 - **License:** Packaging MIT; Synchronet GPL/LGPL (see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/synchronet-docker/blob/main/THIRD-PARTY-NOTICES.md))
 
-
 ## Overview
 
 This repository builds and maintains a source-built **Synchronet BBS** container on **Debian 13 (trixie)** (`debian:13.8-slim`, pinned by digest). The daily resolve step discovers the newest official Debian 13 point-release slim tag and bumps the tag and digest together, so the base stays current automatically. Every CI build resolves the current upstream Synchronet `master` commit, validates the version header (`sbbsdefs.h`), upgrades all Debian packages (`apt-get update && apt-get -y upgrade`), installs the latest SHA-256-verified **Deno** release, runs a container smoke test, and gates publication on **0 fixable vulnerabilities of any severity** in both **Trivy** and **Grype**.
@@ -48,7 +49,6 @@ This repository builds and maintains a source-built **Synchronet BBS** container
 Synchronet is developed at [gitlab.synchro.net/main/sbbs](https://gitlab.synchro.net/main/sbbs). The build fetches the exact commit from the maintained [SynchronetBBS GitHub mirror](https://github.com/SynchronetBBS/sbbs) because unauthenticated GitLab smart-HTTP refs are not consistently available to automated container builders. The packaging modernizes the Debian 11 `bbsio/synchronet` recipe; it is independently maintained and is not an official Synchronet or BBS-IO image.
 
 The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchronet`. Test upgrades on a cold copy of your data directory first.
-
 
 ## Current Versions
 
@@ -75,7 +75,6 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 - ce44144: matrix.js: place the menu by the terminal's font size on a Sixel background
 <!-- versions:end -->
 
-
 ## Supported Tags
 
 Identical signed OCI digests are published to **Docker Hub** (`dgcosenza/synchronet`), **GHCR** (`ghcr.io/dgcosenza/synchronet`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/synchronet`).
@@ -92,14 +91,13 @@ Identical signed OCI digests are published to **Docker Hub** (`dgcosenza/synchro
 
 Each published image records the exact Synchronet version, upstream commit SHA, and Deno version in its OCI labels (`org.opencontainers.image.*` and `io.github.dgcosenza.synchronet.*`). See [`CHANGELOG.md`](https://github.com/dgcosenza/synchronet-docker/blob/main/CHANGELOG.md) for recent default pins and release notes.
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin deployments by **registry digest** rather than pulling an unpinned moving tag:
 
 ```yaml
 image: dgcosenza/synchronet:latest@sha256:<digest>
 ```
-
 
 ## Supported Architectures
 
@@ -168,7 +166,6 @@ services:
 
 Start with `docker compose up -d` and inspect with `docker compose ps` and `docker compose logs --tail=100 bbs`.
 
-
 ## Configuration
 
 ### Environment Variables
@@ -213,7 +210,6 @@ Ports listen inside the container only when enabled in `ctrl/services.ini` and `
 
 Block plaintext protocols from untrusted networks using a host firewall (for example, `DOCKER-USER` iptables/nftables rules) before publishing ports.
 
-
 ## Healthcheck
 
 ```dockerfile
@@ -225,7 +221,6 @@ The healthcheck probes Synchronet's internal `webv4` HTTP listener on `http://12
 
 On a **fresh** `/sbbs-data` volume, `webv4/index.xjs` requires a Guest account before it can serve the index. The CI smoke test waits for webv4 to accept requests (so initialization is complete), then bootstraps an initial user and the Guest account with the upstream `makeuser.js` / `makeguest.js` scripts before waiting for `status=healthy`, exactly as a real install does. Existing volumes with a Guest account are untouched.
 
-
 ## Upgrading and Migrating from `bbsio/synchronet`
 
 This image preserves the `/sbbs-data` layout for the Synchronet `3.22a` data line.
@@ -236,7 +231,6 @@ This image preserves the `/sbbs-data` layout for the Synchronet `3.22a` data lin
 2. Start a side-by-side trial container against a **copy** of `/sbbs-data` on unused loopback ports.
 3. Verify healthcheck status, startup logs, enabled protocols, and idle CPU.
 4. Pin the reviewed image digest in Compose (`dgcosenza/synchronet:latest@sha256:<digest>`), recreate the service, and keep the previous image tag and backup for rollback.
-
 
 ## Supply-Chain Verification
 
@@ -267,7 +261,6 @@ cosign verify-attestation \
 gh attestation verify oci://ghcr.io/dgcosenza/synchronet:latest --owner dgcosenza
 ```
 
-
 ## Security
 
 - **Vulnerability scan policy (all severities with a fix):** Every CI build runs **Trivy** (full table artifact, SARIF upload to GitHub Code Scanning, and blocking `--ignore-unfixed` gate) and **Grype** (`--only-fixed`, severity cutoff `negligible`, blocking gate), plus generates an **SPDX SBOM** artifact via Syft. Publication is blocked on any fixable finding of any severity.
@@ -276,7 +269,6 @@ gh attestation verify oci://ghcr.io/dgcosenza/synchronet:latest --owner dgcosenz
 - **CA bundle:** Ships the current Debian 13 CA bundle at `/etc/ssl/certs/ca-certificates.crt`.
 - **Secret-scanning false-positive allowance:** Trivy's secret scanner stays enabled on every build. `trivy-secret.yaml` contains a single path-scoped allow rule for one upstream binary demo pixmap (`dist/xtrn/univiewer/demo/univiewer_demo.ppm`) whose raw pixel bytes match a SendGrid token regex. No credential is present; no other rule or file is exempted, and the all-severity fixable-vulnerability gate is unchanged.
 - See [`SECURITY.md`](https://github.com/dgcosenza/synchronet-docker/blob/main/SECURITY.md) for reporting guidelines.
-
 
 ## Build Locally
 
@@ -304,7 +296,6 @@ docker buildx build \
 | `IMAGE_REVISION` | `""` | Packaging repository Git SHA. |
 | `IMAGE_SOURCE` | `https://github.com/dgcosenza/synchronet-docker` | Source URL for OCI labels. |
 
-
 ## Update Policy
 
 [`.github/workflows/daily.yml`](https://github.com/dgcosenza/synchronet-docker/blob/main/.github/workflows/daily.yml) runs automatically every day at **04:45 UTC**, on pushes to `main`, on pull requests (verification only, without pushing), and via `workflow_dispatch`. Every scheduled run executes a seven-step automated pipeline (gated by `.github/workflows/public-check.yml`):
@@ -314,7 +305,6 @@ docker buildx build \
 3. **Publish & attest:** Mirrors identical Cosign-signed SLSA L3 digests to GHCR, Docker Hub, and GitLab Container Registry, plus a signed GitHub Release.
 4. **Docs sync & alerting:** Auto-commits `versions.json`/`README.md`/`CHANGELOG.md`, syncs Docker Hub overview, and manages a single `ci-failure` issue.
 
-
 ## Design Decisions
 
 - **Debian 13 (`debian:13.8-slim`) multi-stage build:** Synchronet compiles C/C++ components (including vendored cryptlib and SpiderMonkey) cleanly against current Debian 13 glibc and OpenSSL 3. Compilers and `-dev` headers stay strictly in the `build` stage and are excluded from the `runtime` image.
@@ -322,12 +312,11 @@ docker buildx build \
 - **120-second healthcheck interval:** Synchronet records a guest login/logout session for every HTTP probe; 120 seconds keeps liveness detection responsive without flooding BBS logs.
 - **No `no-new-privileges`:** Required because `sbbs-init` reconciles `/sbbs-data` ownership and `sbbs` uses `cap_net_bind_service` to bind classic BBS ports below 1024.
 
-
 ## License
 
 This repository follows a clear packaging-vs-upstream license split:
 
-- **Container packaging, scripts, CI workflows, and documentation (`packaging: MIT`):** Licensed under the [MIT License](https://github.com/dgcosenza/synchronet-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Bundled upstream software — Synchronet BBS (`SynchronetBBS/sbbs`, mirror of `gitlab.synchro.net/main/sbbs`) (`upstream: GPL-2.0-or-later`):** Copyright Rob Swindell — licensed under the [GNU General Public License (GPL-2.0-or-later)](https://www.synchro.net/copyright.html), with `XPDEV`, `SMBLIB`, `CIOLIB`, `UIFC`, and `XSDK` under the LGPL. Initialization scripts are adapted from the ISC-licensed [`bbs-io/synchronet-docker`](https://github.com/bbs-io/synchronet-docker).
+- **Container packaging, scripts, CI workflows, and documentation (`packaging: MIT`):** Licensed under the [MIT License](https://github.com/dgcosenza/synchronet-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Bundled upstream software - Synchronet BBS (`SynchronetBBS/sbbs`, mirror of `gitlab.synchro.net/main/sbbs`) (`upstream: GPL-2.0-or-later`):** Copyright Rob Swindell - licensed under the [GNU General Public License (GPL-2.0-or-later)](https://www.synchro.net/copyright.html), with `XPDEV`, `SMBLIB`, `CIOLIB`, `UIFC`, and `XSDK` under the LGPL. Initialization scripts are adapted from the ISC-licensed [`bbs-io/synchronet-docker`](https://github.com/bbs-io/synchronet-docker).
 
 Full third-party notices are maintained in [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/synchronet-docker/blob/main/THIRD-PARTY-NOTICES.md). Release history is maintained in [`CHANGELOG.md`](https://github.com/dgcosenza/synchronet-docker/blob/main/CHANGELOG.md).
