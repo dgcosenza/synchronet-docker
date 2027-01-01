@@ -17,6 +17,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 
 <!-- changelog:auto -->
 
+## [3.22a-ab5f0be] — 2027-01-01
+
+### Automated Daily Build
+- Verified components: Synchronet BBS `3.22a (ab5f0be)`, Deno `2.9.10`, Base OS `Debian 13.8 (debian:13.8-slim)`.
+- Architectures verified: `linux/amd64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Synchronet master advanced from 42a90a2 to ab5f0be.
+  - 835d400: Don't discard waiting messages after N or Q at a pause
+  - a0076b6: Keep the line breaks of PETSCII files displayed line by line
+  - 6e2d7cd: matrix.js: change the hint while at the "Fast logon" checkbox
+  - ce44144: matrix.js: place the menu by the terminal's font size on a Sixel background
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (39 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/synchronet@sha256:99cc80174246948bec98fdea67f53167c61e3fc156b34fe505613f9169d0f833` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.22a-42a90a2] — 2026-12-31
 
 ### Automated Daily Build

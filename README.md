@@ -55,24 +55,24 @@ The persistent data mount follows the `/sbbs-data` layout used by `bbsio/synchro
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Synchronet BBS | `3.22a (42a90a2)` |
+| Synchronet BBS | `3.22a (ab5f0be)` |
 | Deno | `2.9.10` |
 | Base OS | `Debian 13.8 (debian:13.8-slim)` |
 | Architectures | `linux/amd64` |
 | Uncompressed size (per arch) | `amd64: 141.9 MB` |
-| Last verified build (UTC) | `2026-12-31` |
-| Published multi-arch digest | `dgcosenza/synchronet@sha256:95cc11f917251262aa4be98fcd98567a27bd780dd126d8d926e9153cb0ccb5dc` |
-| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:95cc11f917251262aa4be98fcd98567a27bd780dd126d8d926e9153cb0ccb5dc` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:95cc11f917251262aa4be98fcd98567a27bd780dd126d8d926e9153cb0ccb5dc` |
+| Last verified build (UTC) | `2027-01-01` |
+| Published multi-arch digest | `dgcosenza/synchronet@sha256:99cc80174246948bec98fdea67f53167c61e3fc156b34fe505613f9169d0f833` |
+| GHCR mirror | `ghcr.io/dgcosenza/synchronet@sha256:99cc80174246948bec98fdea67f53167c61e3fc156b34fe505613f9169d0f833` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/synchronet@sha256:99cc80174246948bec98fdea67f53167c61e3fc156b34fe505613f9169d0f833` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (39 upstream-unfixed) |
 
 **Recent upstream changes:**
-- Synchronet master advanced from 65d217f to 42a90a2.
-- 2ea6cc9: playmidi.js: read more MIDI files, add -r to play on the user's terminal
-- d2d343d: fileinfo.js: use midi_lib.js, list the instruments of MIDI files
-- f5f2d66: cterm_lib.js: wait longer for a MIDI file to start playing
-- 89dd693: midi_lib.js: fix short drum notes that overlap, and use less memory
+- Synchronet master advanced from 42a90a2 to ab5f0be.
+- 835d400: Don't discard waiting messages after N or Q at a pause
+- a0076b6: Keep the line breaks of PETSCII files displayed line by line
+- 6e2d7cd: matrix.js: change the hint while at the "Fast logon" checkbox
+- ce44144: matrix.js: place the menu by the terminal's font size on a Sixel background
 <!-- versions:end -->
 
 
